@@ -419,6 +419,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Scavenger": {
+  "tr": "Ścierwojad",
+  "from": "game",
+  "kind": "name"
+ },
  "Scimitar": {
   "tr": "Sejmitar",
   "from": "game",
@@ -456,6 +461,11 @@
  },
  "Skeleton": {
   "tr": "Szkielet",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton Captain": {
+  "tr": "Kapitan Szkieletów",
   "from": "game",
   "kind": "name"
  },

@@ -25,6 +25,7 @@
 - [Does it call your name?](https://brutaldiablo.com/devlog/town-portal/): the town portal
 - [Removing the painted shadows: the characters](https://brutaldiablo.com/devlog/shadows-characters/)
 - [Carving out the characters' shadows](https://brutaldiablo.com/devlog/carved-shadows/): casting shadows from carved bodies
+- [The dice we must not touch](https://brutaldiablo.com/devlog/same-game/): keeping the game the same: the dice, the clock, the sizes, and the tests
 
 ## Optional
 

@@ -414,6 +414,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Scavenger": {
+  "tr": "Aasfresser",
+  "from": "game",
+  "kind": "name"
+ },
  "Scimitar": {
   "tr": "Krummsäbel",
   "from": "game",
@@ -451,6 +456,11 @@
  },
  "Skeleton": {
   "tr": "Skelett",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton Captain": {
+  "tr": "Skelett-Heerführer",
   "from": "game",
   "kind": "name"
  },

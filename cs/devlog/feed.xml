@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/cs/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Jak vznikaly větší části Brutal Diablo: technologie, slepé uličky a co jsme se naučili.</description>
   <language>cs</language>
-  <lastBuildDate>Tue, 24 Nov 2026 15:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog Brutal Diablo</title><link>https://brutaldiablo.com/cs/devlog/</link></image>
+  <item>
+    <title>Kostky, na které nesmíme sáhnout</title>
+    <link>https://brutaldiablo.com/cs/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/cs/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>Brutal Diablo mění to, jak Diablo vypadá, a vůbec nic na tom, jak se hraje. Dodržet ten slib znamená nechat na pokoji tři věci: kostky, hodiny a velikost každého obrázku.</p>]]></description>
+  </item>
   <item>
     <title>Tesáme postavám stíny</title>
     <link>https://brutaldiablo.com/cs/devlog/carved-shadows/</link>
