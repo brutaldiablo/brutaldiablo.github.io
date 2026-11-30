@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/ru/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Как делались большие куски Brutal Diablo: что под капотом, какие были тупики и чему мы научились.</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 24 Nov 2026 15:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Девлог Brutal Diablo</title><link>https://brutaldiablo.com/ru/devlog/</link></image>
+  <item>
+    <title>Кубики, которые нельзя трогать</title>
+    <link>https://brutaldiablo.com/ru/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/ru/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>Brutal Diablo меняет то, как Diablo выглядит, и ничего не меняет в том, как она играется. Чтобы сдержать это обещание, нельзя трогать три вещи: кубики, часы и размер каждой картинки.</p>]]></description>
+  </item>
   <item>
     <title>Высекаем тени персонажей</title>
     <link>https://brutaldiablo.com/ru/devlog/carved-shadows/</link>

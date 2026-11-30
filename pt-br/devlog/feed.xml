@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/pt-br/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Como fizemos as partes maiores do Brutal Diablo: a tecnologia, os becos sem saída e o que aprendemos.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 24 Nov 2026 15:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog do Brutal Diablo</title><link>https://brutaldiablo.com/pt-br/devlog/</link></image>
+  <item>
+    <title>Os dados que não podemos tocar</title>
+    <link>https://brutaldiablo.com/pt-br/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/pt-br/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>O Brutal Diablo muda o visual do Diablo e nada da jogabilidade. Cumprir essa promessa significa deixar três coisas em paz: os dados, o relógio e o tamanho de cada imagem.</p>]]></description>
+  </item>
   <item>
     <title>Esculpindo as sombras dos personagens</title>
     <link>https://brutaldiablo.com/pt-br/devlog/carved-shadows/</link>

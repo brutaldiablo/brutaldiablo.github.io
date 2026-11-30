@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/de/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Wie die großen Brocken von Brutal Diablo entstanden sind: die Technik, die Sackgassen und was wir dabei gelernt haben.</description>
   <language>de</language>
-  <lastBuildDate>Tue, 24 Nov 2026 15:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog von Brutal Diablo</title><link>https://brutaldiablo.com/de/devlog/</link></image>
+  <item>
+    <title>Die Würfel, die wir nicht anrühren dürfen</title>
+    <link>https://brutaldiablo.com/de/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/de/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>Brutal Diablo ändert, wie Diablo aussieht, aber nichts daran, wie es sich spielt. Um dieses Versprechen zu halten, müssen wir drei Dinge in Ruhe lassen: die Würfel, die Uhr und die Größe jedes Bildes.</p>]]></description>
+  </item>
   <item>
     <title>Gemeißelte Schatten für die Figuren</title>
     <link>https://brutaldiablo.com/de/devlog/carved-shadows/</link>
