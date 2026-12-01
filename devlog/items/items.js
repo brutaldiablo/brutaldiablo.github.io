@@ -29,7 +29,7 @@
       w.querySelectorAll('input[data-key]').forEach(function(r){var v=JSON.parse(r.dataset.values),i=v.indexOf(st[r.dataset.key]);if(i>=0)r.value=i;
         var lab=r.dataset.labels?JSON.parse(r.dataset.labels)[i]:st[r.dataset.key];r.setAttribute('aria-valuetext',lab);
         w.querySelectorAll('[data-label="'+r.dataset.key+'"]').forEach(function(e){e.textContent=lab})});
-      w.querySelectorAll('[data-captions]').forEach(function(e){var m=JSON.parse(e.dataset.captions),k=st[e.dataset.captionKey];if(m[k]!=null)e.textContent=m[k]});
+      w.querySelectorAll('[data-captions]').forEach(function(e){var m=JSON.parse(e.dataset.captions),k=st[e.dataset.captionKey];if(m[k]!=null){e.textContent=m[k];e.innerHTML=e.innerHTML.replace(/(^|[\s(])H(?=[\s,.:;!?)]|$)/g,'$1<kbd class="key">H</kbd>')}});
       w.querySelectorAll('[data-labels-for]').forEach(function(e){var m=JSON.parse(e.dataset.labelsMap);e.textContent=m[st[e.dataset.labelsFor]]||''});
     }
     w.querySelectorAll('.chip[data-key]').forEach(function(b){b.addEventListener('click',function(){
