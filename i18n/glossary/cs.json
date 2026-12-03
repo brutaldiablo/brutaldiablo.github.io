@@ -34,6 +34,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Axe": {
+  "tr": "Sekera",
+  "from": "game",
+  "kind": "name"
+ },
  "Bastard Sword": {
   "tr": "Meč Bastard",
   "from": "game",
@@ -68,6 +73,11 @@
   "tr": "Kniha - Ohnivá Střela",
   "from": "game",
   "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Luk",
+  "from": "game",
+  "kind": "name"
  },
  "Brain": {
   "tr": "Mozek",
@@ -299,6 +309,11 @@
   "from": "game",
   "kind": "name"
  },
+ "Mace": {
+  "tr": "Palice",
+  "from": "game",
+  "kind": "name"
+ },
  "Magic Rock": {
   "tr": "Kouzelný Kámen",
   "from": "game",
@@ -488,6 +503,16 @@
   "tr": "Čaroděj",
   "from": "game",
   "kind": "name"
+ },
+ "Sound off": {
+  "tr": "Zvuky VYP",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Sound on": {
+  "tr": "Zvuky ZAP",
+  "from": "game",
+  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Spektrální Elixír",

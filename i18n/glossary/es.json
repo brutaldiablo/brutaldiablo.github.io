@@ -34,6 +34,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Axe": {
+  "tr": "Hacha",
+  "from": "game",
+  "kind": "name"
+ },
  "Bastard Sword": {
   "tr": "Espada bastarda",
   "from": "game",
@@ -68,6 +73,11 @@
   "tr": "libro de flecha de fuego",
   "from": "game",
   "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Arco",
+  "from": "game",
+  "kind": "name"
  },
  "Brain": {
   "tr": "Cerebro",
@@ -289,6 +299,11 @@
   "from": "game",
   "kind": "name"
  },
+ "Mace": {
+  "tr": "Maza",
+  "from": "game",
+  "kind": "name"
+ },
  "Magic Rock": {
   "tr": "Roca mágica",
   "from": "game",
@@ -478,6 +493,16 @@
   "tr": "Hechicero",
   "from": "game",
   "kind": "name"
+ },
+ "Sound off": {
+  "tr": "APAGADO Sonido",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Sound on": {
+  "tr": "ENCENDIDO Sonido",
+  "from": "game",
+  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Elixir espectral",

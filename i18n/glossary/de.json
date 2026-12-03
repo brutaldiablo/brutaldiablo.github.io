@@ -34,6 +34,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Axe": {
+  "tr": "Axt",
+  "from": "game",
+  "kind": "name"
+ },
  "Bastard Sword": {
   "tr": "Bastardschwert",
   "from": "game",
@@ -68,6 +73,11 @@
   "tr": "Buch mit Feuerblitz",
   "from": "game",
   "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Bogen",
+  "from": "game",
+  "kind": "name"
  },
  "Brain": {
   "tr": "Gehirn",
@@ -289,6 +299,11 @@
   "from": "game",
   "kind": "name"
  },
+ "Mace": {
+  "tr": "Stahlkeule",
+  "from": "game",
+  "kind": "name"
+ },
  "Magic Rock": {
   "tr": "Magischer Stein",
   "from": "game",
@@ -478,6 +493,16 @@
   "tr": "Magier",
   "from": "game",
   "kind": "name"
+ },
+ "Sound off": {
+  "tr": "TonAus",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Sound on": {
+  "tr": "TonAn",
+  "from": "game",
+  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Spektralelixier",
