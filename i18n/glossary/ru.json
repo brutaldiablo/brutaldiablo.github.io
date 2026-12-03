@@ -34,6 +34,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Axe": {
+  "tr": "Топор",
+  "from": "game",
+  "kind": "name"
+ },
  "Bastard Sword": {
   "tr": "Полуторный Меч",
   "from": "game",
@@ -68,6 +73,11 @@
   "tr": "Книга Огненная Стрела",
   "from": "game",
   "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Лук",
+  "from": "game",
+  "kind": "name"
  },
  "Brain": {
   "tr": "Мозг",
@@ -289,6 +299,11 @@
   "from": "game",
   "kind": "name"
  },
+ "Mace": {
+  "tr": "Булава",
+  "from": "game",
+  "kind": "name"
+ },
  "Magic Rock": {
   "tr": "Волшебный Камень",
   "from": "game",
@@ -478,6 +493,16 @@
   "tr": "Маг",
   "from": "game",
   "kind": "name"
+ },
+ "Sound off": {
+  "tr": "Звук ВЫКЛ",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Sound on": {
+  "tr": "Звук ВКЛ",
+  "from": "game",
+  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Призрачный Эликсир",

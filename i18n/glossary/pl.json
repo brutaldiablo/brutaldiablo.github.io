@@ -34,6 +34,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Axe": {
+  "tr": "Topór",
+  "from": "game",
+  "kind": "name"
+ },
  "Bastard Sword": {
   "tr": "Bękarcki Miecz",
   "from": "game",
@@ -68,6 +73,11 @@
   "tr": "Księga czaru: Ognisty Pocisk",
   "from": "game",
   "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Łuk",
+  "from": "game",
+  "kind": "name"
  },
  "Brain": {
   "tr": "Mózg",
@@ -289,6 +299,11 @@
   "from": "game",
   "kind": "name"
  },
+ "Mace": {
+  "tr": "Buława",
+  "from": "game",
+  "kind": "name"
+ },
  "Magic Rock": {
   "tr": "Magiczny Kamień",
   "from": "game",
@@ -483,6 +498,16 @@
   "tr": "Czarodziej",
   "from": "game",
   "kind": "name"
+ },
+ "Sound off": {
+  "tr": "Dźwięk NIE",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Sound on": {
+  "tr": "Dźwięk TAK",
+  "from": "game",
+  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Widmowy Eliksir",
