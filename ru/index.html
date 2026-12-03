@@ -305,6 +305,35 @@ figcaption .wip{display:block;margin-top:.35rem;opacity:.8}
 .yt .play::after{content:"";position:absolute;left:27px;top:14px;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
 .yt .ytplay:hover .play{transform:scale(1.07)}
 .yt iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
+/* why: the answer to the founding story, a line that opens the Rogue's kill in a player over the page */
+.clipline{margin-top:.2rem}
+.clipplay{display:inline-flex;align-items:center;gap:.6em;color:var(--torch);text-decoration:none;cursor:pointer}
+.clipplay .tri{flex:none;position:relative;width:1.55em;height:1.55em;border-radius:50%;background:var(--ember);animation:clippulse 2.6s ease-out infinite}
+.clipplay .tri::after{content:"";position:absolute;left:.6em;top:.44em;border-left:.55em solid #fff6ea;border-top:.34em solid transparent;border-bottom:.34em solid transparent}
+.clipplay .txt{border-bottom:1px dashed rgba(229,139,58,.55);transition:color .15s,border-color .15s}
+.clipplay:hover .txt,.clipplay:focus-visible .txt{color:#ffb070;border-bottom-color:#ffb070}
+@keyframes clippulse{0%{box-shadow:0 0 0 0 rgba(180,40,29,.6)}70%{box-shadow:0 0 0 .7em rgba(180,40,29,0)}100%{box-shadow:0 0 0 0 rgba(180,40,29,0)}}
+@media (prefers-reduced-motion:reduce){.clipplay .tri{animation:none}}
+dialog.clipbox{padding:0;width:min(94vw,1280px);max-width:none;max-height:none;border:1px solid var(--stone-2);border-radius:3px;background:var(--stone);color:var(--bone);box-shadow:0 24px 70px rgba(0,0,0,.75);overflow:visible}
+dialog.clipbox::backdrop{background:rgba(6,4,3,.88)}
+/* opening: the page sinks into the dark and the player rises out of it, lit up like a torch; closing plays it back faster */
+dialog.clipbox[open]{animation:clipin .45s cubic-bezier(.2,.8,.2,1) both}
+dialog.clipbox[open]::backdrop{animation:clipdark .45s ease-out both}
+dialog.clipbox.closing{animation:clipout .22s ease-in both}
+dialog.clipbox.closing::backdrop{animation:clipdark .22s ease-in reverse both}
+@keyframes clipin{from{opacity:0;transform:translateY(18px) scale(.9);filter:brightness(.2) sepia(.6)}60%{opacity:1;filter:brightness(1.15) sepia(.15)}to{opacity:1;transform:none;filter:none}}
+@keyframes clipout{to{opacity:0;transform:translateY(10px) scale(.95);filter:brightness(.3)}}
+@keyframes clipdark{from{background:rgba(6,4,3,0);backdrop-filter:blur(0)}to{background:rgba(6,4,3,.88);backdrop-filter:blur(3px)}}
+@media (prefers-reduced-motion:reduce){dialog.clipbox[open],dialog.clipbox[open]::backdrop,dialog.clipbox.closing,dialog.clipbox.closing::backdrop{animation:none}}
+dialog.clipbox figure{margin:0}
+dialog.clipbox video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:calc(100vh - 7rem);background:#000}
+dialog.clipbox .x{position:absolute;right:0;bottom:calc(100% + .4rem);width:2.3rem;height:2.3rem;padding:0;border:1px solid var(--stone-2);border-radius:50%;background:var(--stone);color:var(--bone);font:400 1.5rem/1 var(--ui);cursor:pointer}
+dialog.clipbox .x::before{content:"\00d7"}
+/* a phone held upright gets the reel's vertical framing, as tall as the screen, the cross inside the picture */
+dialog.clipbox.tall{width:auto}
+dialog.clipbox.tall video{width:auto;max-width:none;aspect-ratio:9/16;max-height:none;height:min(calc(100vh - 2rem),163vw);height:min(calc(100dvh - 2rem),163vw)}
+dialog.clipbox.tall .x{bottom:auto;top:.5rem;right:.5rem;background:rgba(23,18,15,.72)}
+dialog.clipbox .x:hover,dialog.clipbox .x:focus-visible{color:var(--torch);border-color:var(--torch)}
 /* the FAQ: one question per fold, closed at first; a link to #faq-<name> opens its fold */
 .faq{display:grid;gap:.5rem}
 .faq details{border:1px solid var(--stone-2);border-left:3px solid var(--stone-2);background:var(--stone);border-radius:3px}
@@ -342,7 +371,9 @@ h2 kbd.key{font-size:.72em;vertical-align:.12em}
 <section id="why"><div class="wrap"><h2>Зачем мы это делаем</h2>
 <p class="lead">Вы знали, что Diablo поначалу задумывали как пошаговую игру? В таком виде она так и не вышла, поэтому большинство игроков об этом и не узнали. А потом как-то в пятницу после обеда Дэвид Бревик перевёл её в реальное время, взял мышку и кликнул по скелету.</p>
 <div class="strip"><blockquote class="quote"><p>«Воин подошёл и уложил скелета. А я такой: господи боже. Это было офигенно».</p><p class="by">Дэвид Бревик, <cite>Diablo: A Classic Game Postmortem</cite>, GDC 2016</p></blockquote><figure class="media yt"><a aria-label="Смотреть, как Дэвид Бревик рассказывает эту историю: 54 секунды, с YouTube" class="ytplay" data-end="1718" data-start="1664" data-yt="VscdPA6sUkc" href="https://www.youtube.com/watch?v=VscdPA6sUkc&amp;t=1664s"><img alt="Дэвид Бревик на сцене GDC 2016 рядом со слайдом, где Diablo идёт в реальном времени" height="720" loading="lazy" sizes="(max-width:760px) 100vw, 560px" src="/img/why_poster.jpg" srcset="/img/why_poster_640.jpg 640w, /img/why_poster.jpg 1280w" width="1280"/><span aria-hidden="true" class="play"></span></a><figcaption>Рассказывает Дэвид Бревик · 54 с · YouTube</figcaption></figure></div>
-<p class="lead">В 1996-м у каждого из нас был свой первый скелет. С Brutal Diablo мы пытаемся вернуть то самое чувство.</p>
+<p class="lead">В 1996-м у каждого из нас был свой первый скелет. С Brutal Diablo мы пытаемся вернуть то самое чувство…</p>
+<p class="lead clipline"><a aria-haspopup="dialog" class="clipplay" href="/img/rogue_pin.mp4"><span aria-hidden="true" class="tri"></span><span class="txt">…а может, уже и вернули.</span></a></p>
+<dialog aria-label="Разбойница убивает двух зомби и одного из них пригвождает к стене, в Brutal Diablo" class="clipbox" id="clipbox"><button aria-label="Закрыть видео" class="x" type="button"></button><figure><video controls="" height="1080" playsinline="" poster="/img/rogue_pin_poster.jpg" preload="none" width="1920"></video></figure></dialog>
 </div></section>
 <section id="about"><div class="wrap"><h2>Что это такое</h2><p class="lead">Diablo (1996), только с модом. Та же игра, те же квесты, тот же Мясник, но картинка стала лучше.</p>
 <div class="strips">
@@ -457,6 +488,7 @@ document.querySelectorAll('.copy').forEach(function(b){
 <script async="" data-goatcounter="https://brutaldiablo.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
 <script>
 (function(){document.querySelectorAll('a.ytplay').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=document.documentElement.lang||'en',q='start='+a.dataset.start+'&end='+a.dataset.end+'&autoplay=1&rel=0&playsinline=1';if(l.slice(0,2)!=='en')q+='&cc_load_policy=1&cc_lang_pref='+encodeURIComponent(l)+'&hl='+encodeURIComponent(l);var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?'+q;f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;a.replaceWith(f);f.focus()})})})();
+(function(){var a=document.querySelector('a.clipplay'),d=document.getElementById('clipbox');if(!a||!d||typeof d.showModal!=='function')return;var v=d.querySelector('video');function prime(){if(v.getAttribute('src'))return;var tall=matchMedia('(orientation:portrait) and (max-width:900px)').matches;d.classList.toggle('tall',tall);if(tall){v.width=1080;v.height=1920;v.poster='/img/rogue_pin_vertical_poster.jpg'}v.preload='auto';v.src=tall?'/img/rogue_pin_vertical.mp4':matchMedia('(max-width:900px)').matches?'/img/rogue_pin_720.mp4':'/img/rogue_pin.mp4'}a.addEventListener('mouseenter',prime);a.addEventListener('focus',prime);a.addEventListener('touchstart',prime,{passive:true});a.addEventListener('click',function(e){e.preventDefault();prime();try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'clip-rogue '+location.pathname,title:'Rogue clip',event:true})}catch(_){}d.showModal();try{v.currentTime=0}catch(_){}var p=v.play();if(p&&p.catch)p.catch(function(){})});function shut(){if(!d.open||d.classList.contains('closing'))return;v.pause();if(matchMedia('(prefers-reduced-motion:reduce)').matches){d.close();return}d.classList.add('closing');var t,done=function(e){if(e&&e.target!==d)return;clearTimeout(t);d.removeEventListener('animationend',done);d.classList.remove('closing');d.close()};d.addEventListener('animationend',done);t=setTimeout(done,400)}d.addEventListener('cancel',function(e){e.preventDefault();shut()});d.addEventListener('close',function(){v.pause();a.focus()});d.addEventListener('click',function(e){if(e.target===d)shut()});d.querySelector('.x').addEventListener('click',shut)})();
 (function(){function open(){var h=location.hash.slice(1);if(!/^faq-/.test(h))return;var d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}open();window.addEventListener('hashchange',open)})();
 </script>
 </body>
