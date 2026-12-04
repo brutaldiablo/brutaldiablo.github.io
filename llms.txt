@@ -18,6 +18,7 @@
 - [Tristram in 3D](https://brutaldiablo.com/tristram-3d/): the town rebuilt in 3D from the game's painting, to turn around and to download free as clay models (CC BY-NC 4.0)
 - [Kill a zombie](https://brutaldiablo.com/kill-a-zombie/): pick a weapon and tap the zombie; each kill plays one of the new deaths, with its sound
 - [Press kit](https://brutaldiablo.com/press/): the fact sheet, screenshots without a watermark and the logo, free to use in coverage
+- [In the press](https://brutaldiablo.com/press/coverage/): the articles and videos about Brutal Diablo, the newest first
 - [Devlog](https://brutaldiablo.com/devlog/): how the bigger features were made ([RSS](https://brutaldiablo.com/devlog/feed.xml))
 
 ## Devlog posts
