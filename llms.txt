@@ -29,6 +29,7 @@
 - [Removing the painted shadows: the characters](https://brutaldiablo.com/devlog/shadows-characters/)
 - [Carving out the characters' shadows](https://brutaldiablo.com/devlog/carved-shadows/): casting shadows from carved bodies
 - [The dice we must not touch](https://brutaldiablo.com/devlog/same-game/): keeping the game the same: the dice, the clock, the sizes, and the tests
+- [The mystery of the bouncing b00b](https://brutaldiablo.com/devlog/succubus-3d/): the Succubus rebuilt in 3D to find what bounces on her chest
 
 ## Optional
 

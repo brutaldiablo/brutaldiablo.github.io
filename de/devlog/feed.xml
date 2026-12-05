@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/de/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Wie die großen Brocken von Brutal Diablo entstanden sind: die Technik, die Sackgassen und was wir dabei gelernt haben.</description>
   <language>de</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog von Brutal Diablo</title><link>https://brutaldiablo.com/de/devlog/</link></image>
+  <item>
+    <title>Das Rätsel um den hüpfenden B00b</title>
+    <link>https://brutaldiablo.com/de/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/de/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>Am Sukkubus hüpft seit 1996 irgendwas. Wir haben mit moderner CSI-Technik ermittelt.</p>]]></description>
+  </item>
   <item>
     <title>Die Würfel, die wir nicht anrühren dürfen</title>
     <link>https://brutaldiablo.com/de/devlog/same-game/</link>
