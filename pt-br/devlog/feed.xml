@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/pt-br/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Como fizemos as partes maiores do Brutal Diablo: a tecnologia, os becos sem saída e o que aprendemos.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog do Brutal Diablo</title><link>https://brutaldiablo.com/pt-br/devlog/</link></image>
+  <item>
+    <title>O mistério do peit0 que balança</title>
+    <link>https://brutaldiablo.com/pt-br/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/pt-br/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>Tem alguma coisa balançando no Súcubo desde 1996. Usamos tecnologia moderna de CSI para investigar.</p>]]></description>
+  </item>
   <item>
     <title>Os dados que não podemos tocar</title>
     <link>https://brutaldiablo.com/pt-br/devlog/same-game/</link>

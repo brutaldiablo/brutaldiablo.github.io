@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/ru/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Как делались большие куски Brutal Diablo: что под капотом, какие были тупики и чему мы научились.</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Девлог Brutal Diablo</title><link>https://brutaldiablo.com/ru/devlog/</link></image>
+  <item>
+    <title>Тайна прыгающей 0кругл0сти</title>
+    <link>https://brutaldiablo.com/ru/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/ru/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>У Суккуба с 1996 года что-то прыгает. Мы провели расследование с помощью современной техники CSI.</p>]]></description>
+  </item>
   <item>
     <title>Кубики, которые нельзя трогать</title>
     <link>https://brutaldiablo.com/ru/devlog/same-game/</link>

@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/es/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Cómo hicimos las partes más grandes de Brutal Diablo: la técnica, los callejones sin salida y lo que aprendimos.</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog de Brutal Diablo</title><link>https://brutaldiablo.com/es/devlog/</link></image>
+  <item>
+    <title>El misterio del pech0 saltarín</title>
+    <link>https://brutaldiablo.com/es/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/es/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>Algo le rebota al Súcubo desde 1996. Usamos tecnología moderna de CSI para investigarlo.</p>]]></description>
+  </item>
   <item>
     <title>Los dados que no se tocan</title>
     <link>https://brutaldiablo.com/es/devlog/same-game/</link>
