@@ -60,3 +60,4 @@
 .stampwrap.on .stamp{animation:stamp .35s cubic-bezier(.2,.8,.3,1.2) .3s forwards}
 @keyframes stamp{to{opacity:.92;transform:rotate(-12deg) scale(1)}}
 @media (prefers-reduced-motion:reduce){.go.nudge{animation:none}.stage .flash.run{animation:none}.stage circle{animation:none;stroke-dashoffset:0}.stamp{opacity:.92;transform:rotate(-12deg)}.stampwrap.on .stamp{animation:none}}
+.toy.reel video{display:block;width:min(100%,360px);height:auto;aspect-ratio:9/16;background:#000;border-radius:2px}
