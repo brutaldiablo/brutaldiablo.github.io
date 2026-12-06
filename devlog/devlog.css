@@ -197,3 +197,4 @@ footer a{color:var(--ash)}
 .notify .nnote{font-size:.86rem;color:var(--ash)}
 kbd.key{font-family:var(--ui);font-size:.8em;font-weight:700;line-height:1;display:inline-block;padding:.2em .5em .22em;margin:0 .05em;vertical-align:.08em;color:#f3ead9;background:#3a2f28;border:1px solid #8a6a4a;border-bottom-width:3px;border-radius:4px;white-space:nowrap}
 h2 kbd.key{font-size:.72em;vertical-align:.12em}
+.update{border-left:3px solid var(--torch);background:var(--stone);padding:.8rem 1.1rem;border-radius:0 3px 3px 0}
