@@ -61,3 +61,10 @@
 @keyframes stamp{to{opacity:.92;transform:rotate(-12deg) scale(1)}}
 @media (prefers-reduced-motion:reduce){.go.nudge{animation:none}.stage .flash.run{animation:none}.stage circle{animation:none;stroke-dashoffset:0}.stamp{opacity:.92;transform:rotate(-12deg)}.stampwrap.on .stamp{animation:none}}
 .toy.reel video{display:block;width:min(100%,360px);height:auto;aspect-ratio:9/16;background:#000;border-radius:2px}
+/* the reel's links to its posts, centred under it */
+.reelshare{text-align:center;margin:.2rem 0 .5rem}
+.iconrow{list-style:none;margin:0 0 1.2rem;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
+.iconrow a{display:grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid var(--stone-2);background:rgba(23,18,15,.7);border-radius:3px;transition:border-color .15s}
+.iconrow a:hover,.iconrow a:focus-visible{border-color:var(--torch)}
+.iconrow svg{width:1.15rem;height:1.15rem;fill:var(--ash)}
+.iconrow a:hover svg,.iconrow a:focus-visible svg{fill:var(--torch)}
