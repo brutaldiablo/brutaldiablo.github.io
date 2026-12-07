@@ -30,9 +30,10 @@
   "kind": "item"
  },
  "Arkaine's Valor": {
-  "tr": "Arkainova Chrabrost",
-  "from": "game",
-  "kind": "item"
+  "tr": "Arkainova Chrabrost (Arkaine's Valor)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Axe": {
   "tr": "Sekera",
@@ -50,9 +51,10 @@
   "kind": "item"
  },
  "Black Razor": {
-  "tr": "Černá Břitva",
-  "from": "game",
-  "kind": "item"
+  "tr": "Černá Břitva (Black Razor)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Blood Knight": {
   "tr": "Krvavý Rytíř",
@@ -85,9 +87,10 @@
   "kind": "item"
  },
  "Bramble": {
-  "tr": "Réva",
-  "from": "game",
-  "kind": "item"
+  "tr": "Réva (Bramble)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Bronze Amulet of the fox": {
   "tr": "Bronzový Amulet lišky",
@@ -145,9 +148,10 @@
   "kind": "name"
  },
  "Constricting Ring": {
-  "tr": "Stahující Prsten",
-  "from": "game",
-  "kind": "item"
+  "tr": "Stahující Prsten (Constricting Ring)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Crown": {
   "tr": "Koruna",
@@ -190,9 +194,10 @@
   "kind": "item"
  },
  "Empyrean Band": {
-  "tr": "Empyreanský Kroužek",
-  "from": "game",
-  "kind": "item"
+  "tr": "Empyreanský Kroužek (Empyrean Band)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Fire Wall": {
   "tr": "Ohnivá Zeď",
@@ -235,9 +240,10 @@
   "kind": "item"
  },
  "Gonnagal's Dirk": {
-  "tr": "Gonnagalův Nůž",
-  "from": "game",
-  "kind": "item"
+  "tr": "Gonnagalův Nůž (Gonnagal's Dirk)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Gothic Plate": {
   "tr": "Gotické Pláty",
@@ -260,14 +266,16 @@
   "kind": "name"
  },
  "Gryphon's Claw": {
-  "tr": "Gryfův Dráp",
-  "from": "game",
-  "kind": "item"
+  "tr": "Gryfův Dráp (Gryphon's Claw)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Harlequin Crest": {
-  "tr": "Harlekýnský Odznak",
-  "from": "game",
-  "kind": "item"
+  "tr": "Harlekýnský Odznak (Harlequin Crest)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Hell": {
   "tr": "Peklo",
@@ -325,9 +333,10 @@
   "kind": "name"
  },
  "Messerschmidt's Reaver": {
-  "tr": "Messerschmidtův Plenitel",
-  "from": "game",
-  "kind": "item"
+  "tr": "Messerschmidtův Plenitel (Messerschmidt's Reaver)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Morning Star": {
   "tr": "Jitřenka",
@@ -340,14 +349,16 @@
   "kind": "name"
  },
  "Optic Amulet": {
-  "tr": "Optický Amulet",
-  "from": "game",
-  "kind": "item"
+  "tr": "Optický Amulet (Optic Amulet)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "OverLord's Helm": {
-  "tr": "Mocipánova Helma",
-  "from": "game",
-  "kind": "item"
+  "tr": "Mocipánova Helma (OverLord's Helm)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Pause": {
   "tr": "Pauza",
@@ -400,9 +411,10 @@
   "kind": "composed"
  },
  "Ring of Engagement": {
-  "tr": "Zásnubní Prsten",
-  "from": "game",
-  "kind": "item"
+  "tr": "Zásnubní Prsten (Ring of Engagement)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Ring of magic": {
   "tr": "Prsten magie",
@@ -410,9 +422,10 @@
   "kind": "composed"
  },
  "Ring of Regha": {
-  "tr": "Prsten Reghy",
-  "from": "game",
-  "kind": "item"
+  "tr": "Prsten Reghy (Ring of Regha)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Ring of the fox": {
   "tr": "Prsten lišky",
@@ -420,9 +433,10 @@
   "kind": "composed"
  },
  "Ring of Truth": {
-  "tr": "Prsten Pravdy",
-  "from": "game",
-  "kind": "item"
+  "tr": "Prsten Pravdy (Ring of Truth)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Rising Sun": {
   "tr": "Vycházející Slunce",
@@ -435,9 +449,10 @@
   "kind": "name"
  },
  "Royal Circlet": {
-  "tr": "Královská Čelenka",
-  "from": "game",
-  "kind": "item"
+  "tr": "Královská Čelenka (Royal Circlet)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Scavenger": {
   "tr": "Mrchožrout",
@@ -485,9 +500,10 @@
   "note": "the owner's decision (2026-11-15): the everyday Kostlivec, in running text kostlivec, not the game's Skelet; the game itself says Kostlivec in Král Kostlivců"
  },
  "Skeleton Captain": {
-  "tr": "Skelet Kapitán",
-  "from": "game",
-  "kind": "name"
+  "tr": "Kapitán kostlivců",
+  "from": "site",
+  "kind": "name",
+  "note": "the owner's decision (diablo#1041): Czech word order; the game has the English order Kostlivec Kapitán"
  },
  "Skeleton King": {
   "tr": "Král Kostlivců",
@@ -535,9 +551,10 @@
   "kind": "spell"
  },
  "Stonecleaver": {
-  "tr": "Sekač Kamene",
-  "from": "game",
-  "kind": "item"
+  "tr": "Sekač Kamene (Stonecleaver)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Succubus": {
   "tr": "Sukuba",
@@ -550,9 +567,10 @@
   "kind": "item"
  },
  "The Bleeder": {
-  "tr": "Prsten Krvácení",
-  "from": "game",
-  "kind": "item"
+  "tr": "Prsten Krvácení (The Bleeder)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Butcher": {
   "tr": "Řezník",
@@ -560,44 +578,52 @@
   "kind": "name"
  },
  "The Butcher's Cleaver": {
-  "tr": "Řezníkův Sekáček",
-  "from": "game",
-  "kind": "item"
+  "tr": "Řezníkův Sekáček (The Butcher's Cleaver)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Executioner's Blade": {
-  "tr": "Čepel Popravčího",
-  "from": "game",
-  "kind": "item"
+  "tr": "Čepel Popravčího (The Executioner's Blade)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Grandfather": {
-  "tr": "Praotec",
-  "from": "game",
-  "kind": "item"
+  "tr": "Praotec (The Grandfather)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Needler": {
-  "tr": "Jehelníček",
-  "from": "game",
-  "kind": "item"
+  "tr": "Jehelníček (The Needler)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Protector": {
-  "tr": "Ochránce",
-  "from": "game",
-  "kind": "item"
+  "tr": "Ochránce (The Protector)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Rainbow Cloak": {
-  "tr": "Duhový Plášť",
-  "from": "game",
-  "kind": "item"
+  "tr": "Duhový Plášť (The Rainbow Cloak)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "The Undead Crown": {
-  "tr": "Nemrtvá Koruna",
-  "from": "game",
-  "kind": "item"
+  "tr": "Nemrtvá Koruna (The Undead Crown)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Thinking Cap": {
-  "tr": "Přemýšlející Šišák",
-  "from": "game",
-  "kind": "item"
+  "tr": "Přemýšlející Šišák (Thinking Cap)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Tower Shield": {
   "tr": "Pavéza",
@@ -615,9 +641,10 @@
   "note": "in running text too: the name stays in English, written Town Portal"
  },
  "Veil of Steel": {
-  "tr": "Ocelový Závoj",
-  "from": "game",
-  "kind": "item"
+  "tr": "Ocelový Závoj (Veil of Steel)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "War Staff": {
   "tr": "Válečná Hůl",
@@ -630,14 +657,16 @@
   "kind": "name"
  },
  "Windforce": {
-  "tr": "Větrná Síla",
-  "from": "game",
-  "kind": "item"
+  "tr": "Větrná Síla (Windforce)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Wizardspike": {
-  "tr": "Kouzelníkův Hrot",
-  "from": "game",
-  "kind": "item"
+  "tr": "Kouzelníkův Hrot (Wizardspike)",
+  "from": "site",
+  "kind": "item",
+  "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
  "Zombie": {
   "tr": "Zombík",

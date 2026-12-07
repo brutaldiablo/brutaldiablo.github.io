@@ -90,14 +90,16 @@
   "kind": "item"
  },
  "Bronze Amulet of the fox": {
-  "tr": "de bronze Amuleto da raposa",
-  "from": "game",
-  "kind": "composed"
+  "tr": "Amuleto de bronze da raposa",
+  "from": "site",
+  "kind": "composed",
+  "note": "the game composes it ungrammatically; the site writes it with the game's words in Portuguese order (diablo#1041)"
  },
  "Bronze Ring": {
-  "tr": "de bronze Anel",
-  "from": "game",
-  "kind": "composed"
+  "tr": "Anel de bronze",
+  "from": "site",
+  "kind": "composed",
+  "note": "the game composes it ungrammatically; the site writes it with the game's words in Portuguese order (diablo#1041)"
  },
  "Burning Dead": {
   "tr": "Morto Calcinante",
@@ -420,9 +422,10 @@
   "kind": "name"
  },
  "Rogue": {
-  "tr": "Ladina",
-  "from": "game",
-  "kind": "name"
+  "tr": "Renegada",
+  "from": "site",
+  "kind": "name",
+  "note": "the owner's decision (diablo#1041): Blizzard's pt-BR class names for Diablo (1996) itself (Guerreiros, Renegados e Magos), as in D2R and Diablo IV"
  },
  "Royal Circlet": {
   "tr": "Diadema real",
@@ -490,9 +493,10 @@
   "kind": "item"
  },
  "Sorcerer": {
-  "tr": "Feiticeiro",
-  "from": "game",
-  "kind": "name"
+  "tr": "Mago",
+  "from": "site",
+  "kind": "name",
+  "note": "the owner's decision (diablo#1041): Blizzard's pt-BR class names for Diablo (1996) itself (Guerreiros, Renegados e Magos), as in D2R and Diablo IV"
  },
  "Sound off": {
   "tr": "Som INATIVO",
