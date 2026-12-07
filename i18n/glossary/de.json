@@ -170,24 +170,28 @@
   "kind": "name"
  },
  "Elixir of Dexterity": {
-  "tr": "Elixir der Agilität",
-  "from": "game",
-  "kind": "item"
+  "tr": "Elixier der Agilität",
+  "from": "site",
+  "kind": "item",
+  "note": "the game file's spelling slip Elixir; the same page has Elixier and Goldenes Elixier (diablo#1041)"
  },
  "Elixir of Magic": {
-  "tr": "Elixir der Magie",
-  "from": "game",
-  "kind": "item"
+  "tr": "Elixier der Magie",
+  "from": "site",
+  "kind": "item",
+  "note": "the game file's spelling slip Elixir; the same page has Elixier and Goldenes Elixier (diablo#1041)"
  },
  "Elixir of Strength": {
-  "tr": "Elixir der Stärke",
-  "from": "game",
-  "kind": "item"
+  "tr": "Elixier der Stärke",
+  "from": "site",
+  "kind": "item",
+  "note": "the game file's spelling slip Elixir; the same page has Elixier and Goldenes Elixier (diablo#1041)"
  },
  "Elixir of Vitality": {
-  "tr": "Elixir der Vitalität",
-  "from": "game",
-  "kind": "item"
+  "tr": "Elixier der Vitalität",
+  "from": "site",
+  "kind": "item",
+  "note": "the game file's spelling slip Elixir; the same page has Elixier and Goldenes Elixier (diablo#1041)"
  },
  "Empyrean Band": {
   "tr": "Der himmlische Ring",

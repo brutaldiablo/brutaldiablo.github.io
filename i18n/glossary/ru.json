@@ -65,14 +65,16 @@
   "kind": "item"
  },
  "Book of Charged Bolt": {
-  "tr": "Книга Заряженная Стрела",
-  "from": "game",
-  "kind": "composed"
+  "tr": "Книга Заряженной Стрелы",
+  "from": "site",
+  "kind": "composed",
+  "note": "the game composes it ungrammatically; the site writes it with the game's words in Russian grammar (diablo#1041)"
  },
  "Book of Firebolt": {
-  "tr": "Книга Огненная Стрела",
-  "from": "game",
-  "kind": "composed"
+  "tr": "Книга Огненной Стрелы",
+  "from": "site",
+  "kind": "composed",
+  "note": "the game composes it ungrammatically; the site writes it with the game's words in Russian grammar (diablo#1041)"
  },
  "Bow": {
   "tr": "Лук",
@@ -95,9 +97,10 @@
   "kind": "composed"
  },
  "Bronze Ring": {
-  "tr": "Бронзовый Кольцо",
-  "from": "game",
-  "kind": "composed"
+  "tr": "Бронзовое Кольцо",
+  "from": "site",
+  "kind": "composed",
+  "note": "the game composes it ungrammatically; the site writes it with the game's words in Russian grammar (diablo#1041)"
  },
  "Burning Dead": {
   "tr": "Горящий Мертвец",
