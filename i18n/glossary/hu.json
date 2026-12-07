@@ -1,0 +1,705 @@
+{
+ "Adria": {
+  "tr": "Adria",
+  "from": "game",
+  "kind": "name"
+ },
+ "Amulet": {
+  "tr": "Amulett",
+  "from": "site",
+  "note": "the game's \"Nyaklánc\" is a necklace",
+  "kind": "name"
+ },
+ "Amulet of balance": {
+  "tr": "kemény Nyaklánc",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of the fox": {
+  "tr": "róka Nyaklánc",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of vitality": {
+  "tr": "élénk Nyaklánc",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Anvil of Fury": {
+  "tr": "Anvil of Fury",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Arkaine's Valor": {
+  "tr": "Arkaine's Valor",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Axe": {
+  "tr": "Balta",
+  "from": "game",
+  "kind": "name"
+ },
+ "Bastard Sword": {
+  "tr": "Fattyúkard",
+  "from": "game",
+  "kind": "item"
+ },
+ "Black Mushroom": {
+  "tr": "Black Mushroom",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Black Razor": {
+  "tr": "Black Razor",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Blood Knight": {
+  "tr": "Vérlovag",
+  "from": "game",
+  "kind": "name"
+ },
+ "Blood Stone": {
+  "tr": "Blood Stone",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Book of Charged Bolt": {
+  "tr": "Charged Bolt könyv",
+  "from": "site",
+  "note": "the spell stays in English; rebuild grammatically",
+  "kind": "composed"
+ },
+ "Book of Firebolt": {
+  "tr": "Firebolt könyv",
+  "from": "site",
+  "note": "the spell stays in English; rebuild grammatically",
+  "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Íj",
+  "from": "game",
+  "kind": "name"
+ },
+ "Brain": {
+  "tr": "Brain",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak) (the quest item)",
+  "kind": "item"
+ },
+ "Bramble": {
+  "tr": "Bramble",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Bronze Amulet of the fox": {
+  "tr": "róka Bronz Nyaklánc",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Bronze Ring": {
+  "tr": "Bronz Gyűrű",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Burning Dead": {
+  "tr": "Égőhalott",
+  "from": "game",
+  "kind": "name"
+ },
+ "Cain": {
+  "tr": "Cain",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Cap": {
+  "tr": "Fejfedő",
+  "from": "game",
+  "kind": "item"
+ },
+ "Catacombs": {
+  "tr": "Katakombák",
+  "from": "site",
+  "note": "the game's \"Sírkamra\" is a single tomb chamber",
+  "kind": "name"
+ },
+ "Cathedral": {
+  "tr": "Katedrális",
+  "from": "game",
+  "kind": "name"
+ },
+ "Caves": {
+  "tr": "Barlangok",
+  "from": "site",
+  "note": "the area, plural",
+  "kind": "name"
+ },
+ "Chain Mail": {
+  "tr": "Páncéling",
+  "from": "game",
+  "kind": "name"
+ },
+ "Charged Bolt": {
+  "tr": "Charged Bolt",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "spell"
+ },
+ "Claymore": {
+  "tr": "Claymore",
+  "from": "site",
+  "note": "the game's Gaelic \"Claidheamh-mór\" no reader knows",
+  "kind": "item"
+ },
+ "Cleaver": {
+  "tr": "Bárd",
+  "from": "game",
+  "kind": "name"
+ },
+ "Constricting Ring": {
+  "tr": "Constricting Ring",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Crown": {
+  "tr": "Korona",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dagger": {
+  "tr": "Tőr",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dark One": {
+  "tr": "Elfeketült",
+  "from": "game",
+  "kind": "name"
+ },
+ "Deckard Cain": {
+  "tr": "Deckard Cain",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Demon": {
+  "tr": "Démon",
+  "from": "game",
+  "kind": "name"
+ },
+ "Elixir of Dexterity": {
+  "tr": "Az ügyesség csodaszere",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Magic": {
+  "tr": "A mágia csodaszere",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Strength": {
+  "tr": "Az erő csodaszere",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Vitality": {
+  "tr": "Az egészség csodaszere",
+  "from": "game",
+  "kind": "item"
+ },
+ "Empyrean Band": {
+  "tr": "Empyrean Band",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Fire Wall": {
+  "tr": "Fire Wall",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "spell"
+ },
+ "Fireball": {
+  "tr": "Fireball",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "spell"
+ },
+ "Firebolt": {
+  "tr": "Firebolt",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Flesh Clan": {
+  "tr": "Hús‑vér népség",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Helm": {
+  "tr": "Lovagi sisak",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Plate Mail": {
+  "tr": "Nemesi díszpáncél",
+  "from": "game",
+  "kind": "item"
+ },
+ "Fungal Tome": {
+  "tr": "Fungal Tome",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Ghoul": {
+  "tr": "Hullarabló",
+  "from": "game",
+  "kind": "name"
+ },
+ "Gillian": {
+  "tr": "Gillian",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Golden Elixir": {
+  "tr": "Golden Elixir",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Gonnagal's Dirk": {
+  "tr": "Gonnagal's Dirk",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Gothic Plate": {
+  "tr": "Gótikus páncél",
+  "from": "game",
+  "kind": "name"
+ },
+ "Great Axe": {
+  "tr": "Csatabárd",
+  "from": "game",
+  "kind": "item"
+ },
+ "Great Helm": {
+  "tr": "Légiós sisak",
+  "from": "game",
+  "kind": "item"
+ },
+ "Griswold": {
+  "tr": "Griswold",
+  "from": "game",
+  "kind": "name"
+ },
+ "Gryphon's Claw": {
+  "tr": "Gryphon's Claw",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Harlequin Crest": {
+  "tr": "Harlequin Crest",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Horned Demon": {
+  "tr": "Bika Démon",
+  "from": "game",
+  "kind": "name"
+ },
+ "Horror": {
+  "tr": "Rettenet",
+  "from": "game",
+  "kind": "name"
+ },
+ "Kite Shield": {
+  "tr": "Nehéz lovagi pajzs",
+  "from": "game",
+  "kind": "name"
+ },
+ "Lazarus": {
+  "tr": "Lazarus",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Leoric": {
+  "tr": "Leoric",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)"
+ },
+ "Long Staff": {
+  "tr": "Hosszú bot",
+  "from": "site",
+  "note": "the game's \"Rúd\" is a pole",
+  "kind": "item"
+ },
+ "Long War Bow": {
+  "tr": "Háborús hosszú íj",
+  "from": "game",
+  "kind": "name"
+ },
+ "Mace": {
+  "tr": "Buzogány",
+  "from": "game",
+  "kind": "name"
+ },
+ "Magic Rock": {
+  "tr": "Magic Rock",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Mail": {
+  "tr": "Lemezes mellény",
+  "from": "game",
+  "kind": "name"
+ },
+ "Messerschmidt's Reaver": {
+  "tr": "Messerschmidt's Reaver",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Morning Star": {
+  "tr": "Morgenstern",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ogden": {
+  "tr": "Ogden",
+  "from": "game",
+  "kind": "name"
+ },
+ "Optic Amulet": {
+  "tr": "Optic Amulet",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "OverLord's Helm": {
+  "tr": "OverLord's Helm",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Pepin": {
+  "tr": "Pepin",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "name"
+ },
+ "Plate Mail": {
+  "tr": "Nemesi mellény",
+  "from": "game",
+  "kind": "name"
+ },
+ "Potion of Full Healing": {
+  "tr": "Nagy gyógyító fiola",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Mana": {
+  "tr": "Nagy varázs fiola",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Rejuvenation": {
+  "tr": "A teljes megújulás fiolája",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Healing": {
+  "tr": "Gyógyító fiola",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Mana": {
+  "tr": "Varázs fiola",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Rejuvenation": {
+  "tr": "A megújulás fiolája",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of balance": {
+  "tr": "kemény Gyűrű",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Engagement": {
+  "tr": "Ring of Engagement",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Ring of magic": {
+  "tr": "varázs Gyűrű",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Regha": {
+  "tr": "Ring of Regha",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Ring of the fox": {
+  "tr": "róka Gyűrű",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Truth": {
+  "tr": "Ring of Truth",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Rogue": {
+  "tr": "Íjász",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): the 1997 fans' and Hungarian Wikipedia's word; never the game's Zsivány",
+  "kind": "name"
+ },
+ "Royal Circlet": {
+  "tr": "Royal Circlet",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Scavenger": {
+  "tr": "Guberáló",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scimitar": {
+  "tr": "Handzsár",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll": {
+  "tr": "Tekercs",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scroll of Fireball": {
+  "tr": "Fireball tekercs",
+  "from": "site",
+  "note": "the spell stays in English",
+  "kind": "item"
+ },
+ "Scroll of Healing": {
+  "tr": "A gyógyítás tekercse",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Identify": {
+  "tr": "A beazonosítás tekercse",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Stone Curse": {
+  "tr": "Stone Curse tekercs",
+  "from": "site",
+  "note": "the spell stays in English; the game's \"Medúza\" no reader knows",
+  "kind": "item"
+ },
+ "Scroll of Town Portal": {
+  "tr": "Town Portal tekercs",
+  "from": "site",
+  "note": "Town Portal stays in English",
+  "kind": "item"
+ },
+ "Skeleton": {
+  "tr": "Csontváz",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton Captain": {
+  "tr": "Csontvázkapitány",
+  "from": "site",
+  "note": "the game's \"Csontváz Tizedes\" is a corporal",
+  "kind": "name"
+ },
+ "Skeleton King": {
+  "tr": "Skeleton King",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "name"
+ },
+ "Skull Cap": {
+  "tr": "Kalap",
+  "from": "game",
+  "kind": "item"
+ },
+ "Sorcerer": {
+  "tr": "Mágus",
+  "from": "game",
+  "kind": "name"
+ },
+ "Spectral Elixir": {
+  "tr": "Spectral Elixir",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Splint Mail": {
+  "tr": "Szamuráj páncél",
+  "from": "game",
+  "kind": "name"
+ },
+ "Staff of Lazarus": {
+  "tr": "Staff of Lazarus",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Stone Curse": {
+  "tr": "Stone Curse",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "spell"
+ },
+ "Stonecleaver": {
+  "tr": "Stonecleaver",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Succubus": {
+  "tr": "Szukkubusz",
+  "from": "game",
+  "kind": "name"
+ },
+ "Tavern Sign": {
+  "tr": "Tavern Sign",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Bleeder": {
+  "tr": "The Bleeder",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Butcher": {
+  "tr": "Butcher",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak); \"a Butcher\", never the game's \"A Mészáros\"",
+  "kind": "name"
+ },
+ "The Butcher's Cleaver": {
+  "tr": "The Butcher's Cleaver",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Executioner's Blade": {
+  "tr": "The Executioner's Blade",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Grandfather": {
+  "tr": "The Grandfather",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Needler": {
+  "tr": "The Needler",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Protector": {
+  "tr": "The Protector",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Rainbow Cloak": {
+  "tr": "The Rainbow Cloak",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "The Undead Crown": {
+  "tr": "The Undead Crown",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Thinking Cap": {
+  "tr": "Thinking Cap",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Tower Shield": {
+  "tr": "Légiós pajzs",
+  "from": "game",
+  "kind": "item"
+ },
+ "Town Portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "the owner's decision: the name stays in English in every language, the spell, the scroll's portal and the devlog's subject alike; build the sentence so it needs no case ending (\"portál Town Portal\" where the language needs a noun to decline). The item \"Scroll of Town Portal\" keeps the game's name."
+ },
+ "Veil of Steel": {
+  "tr": "Veil of Steel",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "War Staff": {
+  "tr": "Harci bot",
+  "from": "site",
+  "note": "the game's \"Alabárd\" is a halberd",
+  "kind": "item"
+ },
+ "Warrior": {
+  "tr": "Harcos",
+  "from": "game",
+  "kind": "name"
+ },
+ "Windforce": {
+  "tr": "Windforce",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Wizardspike": {
+  "tr": "Wizardspike",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
+  "kind": "item"
+ },
+ "Zombie": {
+  "tr": "Zombi",
+  "from": "game",
+  "kind": "name"
+ },
+ "Hellfire": {
+  "tr": "Hellfire",
+  "from": "site",
+  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
+ },
+ "town portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "in running text too: the name stays in English, written Town Portal"
+ }
+}

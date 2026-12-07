@@ -1,0 +1,639 @@
+{
+ "Adria": {
+  "tr": "Adria",
+  "from": "game",
+  "kind": "name"
+ },
+ "Amulet": {
+  "tr": "Amuleto",
+  "from": "game",
+  "kind": "name"
+ },
+ "Amulet of balance": {
+  "tr": "Amuleto di equilibrio",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of the fox": {
+  "tr": "Amuleto di volpe",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of vitality": {
+  "tr": "Amuleto di vitalità",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Anvil of Fury": {
+  "tr": "Incudine del Furore",
+  "from": "game",
+  "kind": "item"
+ },
+ "Arkaine's Valor": {
+  "tr": "Valore di Arkaine",
+  "from": "site",
+  "note": "the game's \"Valor\" is truncated",
+  "kind": "item"
+ },
+ "Axe": {
+  "tr": "Ascia",
+  "from": "game",
+  "kind": "name"
+ },
+ "Bastard Sword": {
+  "tr": "Spada Bastarda",
+  "from": "game",
+  "kind": "item"
+ },
+ "Black Mushroom": {
+  "tr": "Fungo Nero",
+  "from": "game",
+  "kind": "item"
+ },
+ "Black Razor": {
+  "tr": "Rasoio Nero",
+  "from": "game",
+  "kind": "item"
+ },
+ "Blood Knight": {
+  "tr": "Cavaliere di Sangue",
+  "from": "game",
+  "kind": "name"
+ },
+ "Blood Stone": {
+  "tr": "Pietra di Sangue",
+  "from": "game",
+  "kind": "item"
+ },
+ "Book of Charged Bolt": {
+  "tr": "Libro di Scarica Fulminea",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Book of Firebolt": {
+  "tr": "Libro di Dardo di Fuoco",
+  "from": "site",
+  "note": "follows Firebolt",
+  "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Arco",
+  "from": "game",
+  "kind": "name"
+ },
+ "Brain": {
+  "tr": "Cervello",
+  "from": "game",
+  "kind": "item"
+ },
+ "Bramble": {
+  "tr": "Rovo",
+  "from": "game",
+  "kind": "item"
+ },
+ "Bronze Amulet of the fox": {
+  "tr": "Bronzo Amuleto di volpe",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Bronze Ring": {
+  "tr": "Anello di Bronzo",
+  "from": "site",
+  "note": "the game composes \"Anello Bronzo\"",
+  "kind": "composed"
+ },
+ "Burning Dead": {
+  "tr": "Morto al Rogo",
+  "from": "game",
+  "kind": "name"
+ },
+ "Cap": {
+  "tr": "Cappuccio",
+  "from": "game",
+  "kind": "item"
+ },
+ "Catacombs": {
+  "tr": "Catacombe",
+  "from": "game",
+  "kind": "name"
+ },
+ "Cathedral": {
+  "tr": "Cattedrale",
+  "from": "game",
+  "kind": "name"
+ },
+ "Caves": {
+  "tr": "Caverne",
+  "from": "game",
+  "kind": "name"
+ },
+ "Chain Mail": {
+  "tr": "Cotta di Maglia",
+  "from": "game",
+  "kind": "name"
+ },
+ "Charged Bolt": {
+  "tr": "Scarica Fulminea",
+  "from": "game",
+  "kind": "spell"
+ },
+ "Claymore": {
+  "tr": "Claymore",
+  "from": "game",
+  "kind": "item"
+ },
+ "Cleaver": {
+  "tr": "Mannaia",
+  "from": "game",
+  "kind": "name"
+ },
+ "Constricting Ring": {
+  "tr": "Anello Costrittivo",
+  "from": "game",
+  "kind": "item"
+ },
+ "Crown": {
+  "tr": "Corona",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dagger": {
+  "tr": "Daga",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dark One": {
+  "tr": "Oscuro",
+  "from": "game",
+  "kind": "name"
+ },
+ "Demon": {
+  "tr": "Demone",
+  "from": "game",
+  "kind": "name"
+ },
+ "Elixir of Dexterity": {
+  "tr": "Elisir di Destrezza",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Magic": {
+  "tr": "Elisir di Magia",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Strength": {
+  "tr": "Elisir di Forza",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Vitality": {
+  "tr": "Elisir di Vitalità",
+  "from": "game",
+  "kind": "item"
+ },
+ "Empyrean Band": {
+  "tr": "Banda Empirea",
+  "from": "game",
+  "kind": "item"
+ },
+ "Fire Wall": {
+  "tr": "Muro di Fuoco",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): Blizzard's (D2R, D4)",
+  "kind": "spell"
+ },
+ "Fireball": {
+  "tr": "Palla di Fuoco",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): Blizzard's (D2R, D4)",
+  "kind": "spell"
+ },
+ "Firebolt": {
+  "tr": "Dardo di Fuoco",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): Blizzard's (D4); the game's \"Fulmine Infuocato\" says lightning"
+ },
+ "Flesh Clan": {
+  "tr": "Clan delle Viscere",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Helm": {
+  "tr": "Elmo Intero",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Plate Mail": {
+  "tr": "Corazza Intera a Piastre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Fungal Tome": {
+  "tr": "Tomo Fungino",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ghoul": {
+  "tr": "Ghoul",
+  "from": "game",
+  "kind": "name"
+ },
+ "Golden Elixir": {
+  "tr": "Elisir Dorato",
+  "from": "game",
+  "kind": "item"
+ },
+ "Gonnagal's Dirk": {
+  "tr": "Pugnale di Gonnagal",
+  "from": "game",
+  "kind": "item"
+ },
+ "Gothic Plate": {
+  "tr": "Armatura Gotica",
+  "from": "game",
+  "kind": "name"
+ },
+ "Great Axe": {
+  "tr": "Ascia Superiore",
+  "from": "game",
+  "kind": "item"
+ },
+ "Great Helm": {
+  "tr": "Elmo Superiore",
+  "from": "game",
+  "kind": "item"
+ },
+ "Griswold": {
+  "tr": "Griswold",
+  "from": "game",
+  "kind": "name"
+ },
+ "Gryphon's Claw": {
+  "tr": "Artiglio del Grifone",
+  "from": "site",
+  "note": "the game's \"Artiglio di Grifoni\" is ungrammatical",
+  "kind": "item"
+ },
+ "Harlequin Crest": {
+  "tr": "Elmo Arlecchino",
+  "from": "game",
+  "kind": "item"
+ },
+ "Horned Demon": {
+  "tr": "Demone Cornuto",
+  "from": "game",
+  "kind": "name"
+ },
+ "Horror": {
+  "tr": "Orrore",
+  "from": "game",
+  "kind": "name"
+ },
+ "Kite Shield": {
+  "tr": "Scudo a Goccia",
+  "from": "game",
+  "kind": "name"
+ },
+ "Long Staff": {
+  "tr": "Verga Lunga",
+  "from": "game",
+  "kind": "item"
+ },
+ "Long War Bow": {
+  "tr": "Arco Lungo da Guerra",
+  "from": "game",
+  "kind": "name"
+ },
+ "Mace": {
+  "tr": "Mazza",
+  "from": "game",
+  "kind": "name"
+ },
+ "Magic Rock": {
+  "tr": "Gemma Magica",
+  "from": "game",
+  "kind": "item"
+ },
+ "Mail": {
+  "tr": "Corazza",
+  "from": "game",
+  "kind": "name"
+ },
+ "Messerschmidt's Reaver": {
+  "tr": "Preda di Messerschmidt",
+  "from": "game",
+  "kind": "item"
+ },
+ "Morning Star": {
+  "tr": "Mazza Chiodata",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ogden": {
+  "tr": "Ogden",
+  "from": "game",
+  "kind": "name"
+ },
+ "Optic Amulet": {
+  "tr": "Amuleto Ottico",
+  "from": "game",
+  "kind": "item"
+ },
+ "OverLord's Helm": {
+  "tr": "Elmo del Lord Supremo",
+  "from": "game",
+  "kind": "item"
+ },
+ "Pepin": {
+  "tr": "Pepin",
+  "from": "game",
+  "kind": "name"
+ },
+ "Plate Mail": {
+  "tr": "Corazza a Piastre",
+  "from": "game",
+  "kind": "name"
+ },
+ "Potion of Full Healing": {
+  "tr": "Pozione di Guarigione Totale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Mana": {
+  "tr": "Pozione del Mana Totale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Rejuvenation": {
+  "tr": "Gran Pozione di Giovinezza",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Healing": {
+  "tr": "Pozione di Guarigione",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Mana": {
+  "tr": "Pozione del Mana",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Rejuvenation": {
+  "tr": "Pozione di Giovinezza",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of balance": {
+  "tr": "Anello di equilibrio",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Engagement": {
+  "tr": "Anello del Dovere",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of magic": {
+  "tr": "Anello di magia",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Regha": {
+  "tr": "Anello di Regha",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of the fox": {
+  "tr": "Anello di volpe",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Truth": {
+  "tr": "Anello della Verità",
+  "from": "game",
+  "kind": "item"
+ },
+ "Rogue": {
+  "tr": "Tagliagole",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): Blizzard's Italian for the 1996 class; invariable, \"la Tagliagole\"; never Stregone",
+  "kind": "name"
+ },
+ "Royal Circlet": {
+  "tr": "Cerchio Regale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scavenger": {
+  "tr": "Necrofago",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scimitar": {
+  "tr": "Scimitarra",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll": {
+  "tr": "Pergamena",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scroll of Fireball": {
+  "tr": "Pergamena di Palla di Fuoco",
+  "from": "site",
+  "note": "follows Fireball, with the \"di\" the game drops",
+  "kind": "composed"
+ },
+ "Scroll of Healing": {
+  "tr": "Pergamena di Guarigione",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Identify": {
+  "tr": "Pergamena dell’Identità",
+  "from": "site",
+  "kind": "item",
+  "note": "the site's typographic apostrophe"
+ },
+ "Scroll of Stone Curse": {
+  "tr": "Pergamena Pietra Malefica",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Town Portal": {
+  "tr": "Pergamena del Portale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Skeleton": {
+  "tr": "Scheletro",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton Captain": {
+  "tr": "Capitano Scheletro",
+  "from": "site",
+  "note": "the game's \"Scheletro Capo\" is odd",
+  "kind": "name"
+ },
+ "Skeleton King": {
+  "tr": "Re Scheletro",
+  "from": "site",
+  "note": "Blizzard, the press and Wikipedia; the game's \"Scheletro Re\" is un-Italian word order",
+  "kind": "name"
+ },
+ "Skull Cap": {
+  "tr": "Copricapo",
+  "from": "game",
+  "kind": "item"
+ },
+ "Sorcerer": {
+  "tr": "Incantatore",
+  "from": "site",
+  "note": "the owner's decision (2026-12-07, decisions page): Blizzard's Italian for the 1996 class; never Stregone (Blizzard's Warlock)",
+  "kind": "name"
+ },
+ "Spectral Elixir": {
+  "tr": "Elisir Spettrale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Splint Mail": {
+  "tr": "Corazza Lamellare",
+  "from": "game",
+  "kind": "name"
+ },
+ "Staff of Lazarus": {
+  "tr": "Verga di Lazarus",
+  "from": "game",
+  "kind": "item"
+ },
+ "Stone Curse": {
+  "tr": "Inganno di Pietra",
+  "from": "game",
+  "kind": "spell"
+ },
+ "Stonecleaver": {
+  "tr": "Fendiroccia",
+  "from": "game",
+  "kind": "item"
+ },
+ "Succubus": {
+  "tr": "Succube",
+  "from": "game",
+  "kind": "name"
+ },
+ "Tavern Sign": {
+  "tr": "L’Insegna",
+  "from": "site",
+  "kind": "item",
+  "note": "the site's typographic apostrophe"
+ },
+ "The Bleeder": {
+  "tr": "Salassatore",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Butcher": {
+  "tr": "Il Macellaio",
+  "from": "game",
+  "kind": "name"
+ },
+ "The Butcher's Cleaver": {
+  "tr": "Mannaia del Macellaio",
+  "from": "site",
+  "note": "lower-case \"del\", as D4 writes it",
+  "kind": "item"
+ },
+ "The Executioner's Blade": {
+  "tr": "La Lama del Carnefice",
+  "from": "site",
+  "note": "lower-case \"del\"",
+  "kind": "item"
+ },
+ "The Grandfather": {
+  "tr": "Il Nonno",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Needler": {
+  "tr": "Pungitore",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Protector": {
+  "tr": "Il Protettore",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Rainbow Cloak": {
+  "tr": "Manto Arcobaleno",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Undead Crown": {
+  "tr": "Corona Immortale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Thinking Cap": {
+  "tr": "Cappuccio del Pensiero",
+  "from": "game",
+  "kind": "item"
+ },
+ "Tower Shield": {
+  "tr": "Scudo a Torre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Town Portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "the owner's decision: the name stays in English in every language, the spell, the scroll's portal and the devlog's subject alike; build the sentence so it needs no case ending (\"portál Town Portal\" where the language needs a noun to decline). The item \"Scroll of Town Portal\" keeps the game's name."
+ },
+ "Veil of Steel": {
+  "tr": "Velo d’Acciaio",
+  "from": "site",
+  "kind": "item",
+  "note": "the site's typographic apostrophe"
+ },
+ "War Staff": {
+  "tr": "Verga da Guerra",
+  "from": "game",
+  "kind": "item"
+ },
+ "Warrior": {
+  "tr": "Guerriero",
+  "from": "game",
+  "kind": "name"
+ },
+ "Windforce": {
+  "tr": "Forza del Vento",
+  "from": "game",
+  "kind": "item"
+ },
+ "Wizardspike": {
+  "tr": "Picca del Mago",
+  "from": "game",
+  "kind": "item"
+ },
+ "Zombie": {
+  "tr": "Zombie",
+  "from": "site",
+  "note": "everyone writes zombie; the game's \"Zombi\" is dated",
+  "kind": "name"
+ },
+ "Hellfire": {
+  "tr": "Hellfire",
+  "from": "site",
+  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
+ },
+ "town portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "in running text too: the name stays in English, written Town Portal"
+ }
+}

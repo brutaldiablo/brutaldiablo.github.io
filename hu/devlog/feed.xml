@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Brutal Diablo devlog</title>
+  <link>https://brutaldiablo.com/hu/devlog/</link>
+  <atom:link href="https://brutaldiablo.com/hu/devlog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Így készültek a Brutal Diablo nagyobb darabjai: a technika, a zsákutcák, és amit megtanultunk.</description>
+  <language>hu</language>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Brutal Diablo devlog</title><link>https://brutaldiablo.com/hu/devlog/</link></image>
+  <item>
+    <title>A pattogó cick0 rejtélye</title>
+    <link>https://brutaldiablo.com/hu/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>A Szukkubuszon 1996 óta pattog valami. Modern CSI-technikával jártunk utána.</p>]]></description>
+  </item>
+  <item>
+    <title>A kocka, amihez nem nyúlhatunk</title>
+    <link>https://brutaldiablo.com/hu/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>A Brutal Diablo azon változtat, ahogy a Diablo kinéz, azon viszont semmit, ahogy játszani kell vele. Hogy ezt az ígéretet betartsuk, három dolgot békén kell hagynunk: a kockát, az órát és minden egyes kép méretét.</p>]]></description>
+  </item>
+  <item>
+    <title>Kifaragtuk a karakterek árnyékát</title>
+    <link>https://brutaldiablo.com/hu/devlog/carved-shadows/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/carved-shadows/</guid>
+    <pubDate>Tue, 24 Nov 2026 15:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/carved-shadows/og.jpg" width="1200"/></p><p>A Diablo hősei és szörnyei lapos képek, belefestett árnyékkal. Azt akartuk, hogy minden parázstartó, fáklya és tűzgolyó valódi árnyékot vessen, ezért minden karakternek testet faragtunk azokból a képekből, amikből a játék kirajzolja.</p>]]></description>
+  </item>
+  <item>
+    <title>Leszedtük a festett árnyékokat: a karakterek</title>
+    <link>https://brutaldiablo.com/hu/devlog/shadows-characters/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/shadows-characters/</guid>
+    <pubDate>Mon, 16 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/shadows-characters/og.jpg" width="1200"/></p><p>A Diablo minden hőse és szörnye a képébe festve hordja az árnyékát. Elmeséljük, hogyan választottuk szét az árnyékot és a karaktert 92 424 képkockán, és miért adott annyi munkát egy fekete csizma egy fekete árnyékon.</p>]]></description>
+  </item>
+  <item>
+    <title>A neveden szólít?</title>
+    <link>https://brutaldiablo.com/hu/devlog/town-portal/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/town-portal/</guid>
+    <pubDate>Thu, 12 Nov 2026 09:30:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/town-portal/og.jpg" width="1200"/></p><p>Hogyan kelt újra életre a Town Portal a Diablóban, és miért maradt a nagy része olyan, amilyennek a Blizzard North megrajzolta.</p>]]></description>
+  </item>
+  <item>
+    <title>Leporoltuk a Diablo lootját</title>
+    <link>https://brutaldiablo.com/hu/devlog/items/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/items/</guid>
+    <pubDate>Mon, 09 Nov 2026 09:03:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/items/og.jpg" width="1200"/></p><p>Hogyan festettük újra a Diablo mind a 179 tárgyképét, és miért volt a legnehezebb békén hagyni őket.</p>]]></description>
+  </item>
+  <item>
+    <title>A vér, amit a Diablónak szántak</title>
+    <link>https://brutaldiablo.com/hu/devlog/gore/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/gore/</guid>
+    <pubDate>Sun, 08 Nov 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/gore/og_post.jpg" width="1200"/></p><p>A Diablo alkotói nyersnek és véresnek akarták. A játék végül úgy jelent meg, hogy a vér nagy részét egyetlen szoba padlójába festették. Visszamentünk abba a szobába, hogy megtanuljuk, hogyan csinálták, aztán megtanítottuk a motort, hogy ugyanígy fessen vért, mindenhol, menet közben.</p>]]></description>
+  </item>
+</channel>
+</rss>

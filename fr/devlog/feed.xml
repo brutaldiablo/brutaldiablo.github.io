@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Devlog de Brutal Diablo</title>
+  <link>https://brutaldiablo.com/fr/devlog/</link>
+  <atom:link href="https://brutaldiablo.com/fr/devlog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Comment les gros morceaux de Brutal Diablo ont été faits : la technique, les impasses et ce qu'on a appris.</description>
+  <language>fr</language>
+  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog de Brutal Diablo</title><link>https://brutaldiablo.com/fr/devlog/</link></image>
+  <item>
+    <title>Le mystère du l0l0 qui rebondit</title>
+    <link>https://brutaldiablo.com/fr/devlog/succubus-3d/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/succubus-3d/</guid>
+    <pubDate>Sat, 05 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/succubus-3d/og.jpg" width="1200"/></p><p>Quelque chose rebondit sur la Succube depuis 1996. On a mené l'enquête façon Les Experts, avec la technologie d'aujourd'hui.</p>]]></description>
+  </item>
+  <item>
+    <title>Les dés qu'il ne faut pas toucher</title>
+    <link>https://brutaldiablo.com/fr/devlog/same-game/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/same-game/</guid>
+    <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/same-game/og.jpg" width="1200"/></p><p>Brutal Diablo change l'apparence de Diablo et rien à la façon dont il se joue. Tenir cette promesse, c'est laisser trois choses tranquilles : les dés, l'horloge et la taille de chaque image.</p>]]></description>
+  </item>
+  <item>
+    <title>Sculpter les ombres des personnages</title>
+    <link>https://brutaldiablo.com/fr/devlog/carved-shadows/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/carved-shadows/</guid>
+    <pubDate>Tue, 24 Nov 2026 15:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/carved-shadows/og.jpg" width="1200"/></p><p>Les héros et les monstres de Diablo sont des images plates, avec leur ombre peinte dedans. On voulait que chaque brasero, chaque torche et chaque boule de feu projette de vraies ombres, alors on a sculpté un corps à chaque personnage à partir des images avec lesquelles le jeu le dessine.</p>]]></description>
+  </item>
+  <item>
+    <title>Retirer les ombres peintes : les personnages</title>
+    <link>https://brutaldiablo.com/fr/devlog/shadows-characters/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/shadows-characters/</guid>
+    <pubDate>Mon, 16 Nov 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/shadows-characters/og.jpg" width="1200"/></p><p>Dans Diablo, chaque héros et chaque monstre porte son ombre peinte dans l'image. Voici comment on a distingué l'ombre du personnage sur 92 424 images, et pourquoi une botte noire sur une ombre noire nous a donné du fil à retordre.</p>]]></description>
+  </item>
+  <item>
+    <title>Est-ce qu'il vous appelle ?</title>
+    <link>https://brutaldiablo.com/fr/devlog/town-portal/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/town-portal/</guid>
+    <pubDate>Thu, 12 Nov 2026 09:30:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/town-portal/og.jpg" width="1200"/></p><p>Comment le Town Portal de Diablo a repris vie, et pourquoi l'essentiel est resté tel que Blizzard North l'a dessiné.</p>]]></description>
+  </item>
+  <item>
+    <title>Le butin de Diablo dépoussiéré</title>
+    <link>https://brutaldiablo.com/fr/devlog/items/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/items/</guid>
+    <pubDate>Mon, 09 Nov 2026 09:03:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/items/og.jpg" width="1200"/></p><p>Comment on a repeint les 179 images d'inventaire de Diablo, et pourquoi le plus dur a été de ne pas y toucher.</p>]]></description>
+  </item>
+  <item>
+    <title>Le sang que Diablo aurait dû avoir</title>
+    <link>https://brutaldiablo.com/fr/devlog/gore/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/gore/</guid>
+    <pubDate>Sun, 08 Nov 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/gore/og_post.jpg" width="1200"/></p><p>Les créateurs de Diablo le voulaient âpre et gore. Le jeu est sorti avec presque tout son sang peint sur le sol d'une seule salle. On est retournés dans cette salle pour comprendre comment ils avaient fait, puis on a appris au moteur à peindre le sang de la même façon, partout, au moment où ça se passe.</p>]]></description>
+  </item>
+</channel>
+</rss>
