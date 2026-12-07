@@ -1,0 +1,629 @@
+{
+ "Adria": {
+  "tr": "Adria",
+  "from": "game",
+  "kind": "name"
+ },
+ "Amulet": {
+  "tr": "Amulette",
+  "from": "game",
+  "kind": "name"
+ },
+ "Amulet of balance": {
+  "tr": "Amulette d'Équilibre",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of the fox": {
+  "tr": "Amulette du Renard",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Amulet of vitality": {
+  "tr": "Amulette de Vitalité",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Anvil of Fury": {
+  "tr": "Enclume de Fureur",
+  "from": "game",
+  "kind": "item"
+ },
+ "Arkaine's Valor": {
+  "tr": "La Vaillance d'Arkaine",
+  "from": "game",
+  "kind": "item"
+ },
+ "Axe": {
+  "tr": "Hache",
+  "from": "game",
+  "kind": "name"
+ },
+ "Bastard Sword": {
+  "tr": "Fauchard",
+  "from": "game",
+  "kind": "item"
+ },
+ "Black Mushroom": {
+  "tr": "Champignon Noir",
+  "from": "game",
+  "kind": "item"
+ },
+ "Black Razor": {
+  "tr": "Rasoir Noir",
+  "from": "game",
+  "kind": "item"
+ },
+ "Blood Knight": {
+  "tr": "Chevalier de Sang",
+  "from": "game",
+  "kind": "name"
+ },
+ "Blood Stone": {
+  "tr": "Pierre de Sang",
+  "from": "game",
+  "kind": "item"
+ },
+ "Book of Charged Bolt": {
+  "tr": "Livre : Trait de Foudre",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Book of Firebolt": {
+  "tr": "Livre : Trait de Feu",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Bow": {
+  "tr": "Arc",
+  "from": "game",
+  "kind": "name"
+ },
+ "Brain": {
+  "tr": "Cerveau",
+  "from": "game",
+  "kind": "item"
+ },
+ "Bramble": {
+  "tr": "Roncier",
+  "from": "game",
+  "kind": "item"
+ },
+ "Bronze Amulet of the fox": {
+  "tr": "Amulette en Bronze du Renard",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Bronze Ring": {
+  "tr": "Bague en Bronze",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Burning Dead": {
+  "tr": "Mort Ardent",
+  "from": "game",
+  "kind": "name"
+ },
+ "Cap": {
+  "tr": "Capuchon",
+  "from": "game",
+  "kind": "item"
+ },
+ "Catacombs": {
+  "tr": "Catacombes",
+  "from": "game",
+  "kind": "name"
+ },
+ "Cathedral": {
+  "tr": "Cathédrale",
+  "from": "game",
+  "kind": "name"
+ },
+ "Caves": {
+  "tr": "Grottes",
+  "from": "game",
+  "kind": "name"
+ },
+ "Chain Mail": {
+  "tr": "Tunique de Mailles",
+  "from": "game",
+  "kind": "name"
+ },
+ "Charged Bolt": {
+  "tr": "Trait de Foudre",
+  "from": "game",
+  "kind": "spell"
+ },
+ "Claymore": {
+  "tr": "Claymore",
+  "from": "game",
+  "kind": "item"
+ },
+ "Cleaver": {
+  "tr": "Couperet",
+  "from": "game",
+  "kind": "name"
+ },
+ "Constricting Ring": {
+  "tr": "Anneau Garrottant",
+  "from": "game",
+  "kind": "item"
+ },
+ "Crown": {
+  "tr": "Couronne",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dagger": {
+  "tr": "Dague",
+  "from": "game",
+  "kind": "item"
+ },
+ "Dark One": {
+  "tr": "Sombre",
+  "from": "game",
+  "kind": "name"
+ },
+ "Demon": {
+  "tr": "Démon",
+  "from": "game",
+  "kind": "name"
+ },
+ "Elixir of Dexterity": {
+  "tr": "Élixir de Dextérité",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Magic": {
+  "tr": "Élixir de Magie",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Strength": {
+  "tr": "Élixir de Force",
+  "from": "game",
+  "kind": "item"
+ },
+ "Elixir of Vitality": {
+  "tr": "Élixir de Vitalité",
+  "from": "game",
+  "kind": "item"
+ },
+ "Empyrean Band": {
+  "tr": "Chevalière Empyréenne",
+  "from": "game",
+  "kind": "item"
+ },
+ "Fire Wall": {
+  "tr": "Mur de Feu",
+  "from": "game",
+  "kind": "spell"
+ },
+ "Fireball": {
+  "tr": "Boule de Feu",
+  "from": "site",
+  "note": "the game writes both \"Boule de feu\" and \"Boule de Feu\"; one capitalisation, as the scroll has it",
+  "kind": "spell"
+ },
+ "Firebolt": {
+  "tr": "Trait de Feu",
+  "from": "site",
+  "note": "the game's spell name, also Diablo II's French"
+ },
+ "Flesh Clan": {
+  "tr": "Clan de la Chair",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Helm": {
+  "tr": "Grand Heaume",
+  "from": "game",
+  "kind": "name"
+ },
+ "Full Plate Mail": {
+  "tr": "Harnois",
+  "from": "game",
+  "kind": "item"
+ },
+ "Fungal Tome": {
+  "tr": "Tome Fongique",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ghoul": {
+  "tr": "Goule",
+  "from": "game",
+  "kind": "name"
+ },
+ "Golden Elixir": {
+  "tr": "Élixir Doré",
+  "from": "game",
+  "kind": "item"
+ },
+ "Gonnagal's Dirk": {
+  "tr": "Poignard de Gonnagal",
+  "from": "game",
+  "kind": "item"
+ },
+ "Gothic Plate": {
+  "tr": "Armure Gothique",
+  "from": "game",
+  "kind": "name"
+ },
+ "Great Axe": {
+  "tr": "Grande Hache",
+  "from": "game",
+  "kind": "item"
+ },
+ "Great Helm": {
+  "tr": "Bassinet",
+  "from": "game",
+  "kind": "item"
+ },
+ "Griswold": {
+  "tr": "Griswold",
+  "from": "game",
+  "kind": "name"
+ },
+ "Gryphon's Claw": {
+  "tr": "Griffe de Griffon",
+  "from": "game",
+  "kind": "item"
+ },
+ "Harlequin Crest": {
+  "tr": "Cimier Arlequin",
+  "from": "game",
+  "kind": "item"
+ },
+ "Horned Demon": {
+  "tr": "Démon Cornu",
+  "from": "game",
+  "kind": "name"
+ },
+ "Horror": {
+  "tr": "Horreur",
+  "from": "game",
+  "kind": "name"
+ },
+ "Kite Shield": {
+  "tr": "Bouclier Normand",
+  "from": "game",
+  "kind": "name"
+ },
+ "Lazarus": {
+  "tr": "Lazarus",
+  "from": "site",
+  "note": "never Diablo III's \"Lazare\""
+ },
+ "Long Staff": {
+  "tr": "Bâton Long",
+  "from": "game",
+  "kind": "item"
+ },
+ "Long War Bow": {
+  "tr": "Arc Long de Guerre",
+  "from": "game",
+  "kind": "name"
+ },
+ "Mace": {
+  "tr": "Masse d'Armes",
+  "from": "game",
+  "kind": "name"
+ },
+ "Magic Rock": {
+  "tr": "Roche Céleste",
+  "from": "game",
+  "kind": "item"
+ },
+ "Mail": {
+  "tr": "Maille",
+  "from": "game",
+  "kind": "name"
+ },
+ "Messerschmidt's Reaver": {
+  "tr": "Saccageur de Messerschmidt",
+  "from": "game",
+  "kind": "item"
+ },
+ "Morning Star": {
+  "tr": "Étoile du Matin",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ogden": {
+  "tr": "Ogden",
+  "from": "site",
+  "note": "the game's standalone string is the typo \"Odgen\"; its own \"Ogden le Tavernier\" is right",
+  "kind": "name"
+ },
+ "Optic Amulet": {
+  "tr": "Amulette Optique",
+  "from": "game",
+  "kind": "item"
+ },
+ "OverLord's Helm": {
+  "tr": "Heaume de Suzerain",
+  "from": "game",
+  "kind": "item"
+ },
+ "Pepin": {
+  "tr": "Pepin",
+  "from": "game",
+  "kind": "name"
+ },
+ "Plate Mail": {
+  "tr": "Demi Armure",
+  "from": "game",
+  "kind": "name"
+ },
+ "Potion of Full Healing": {
+  "tr": "Potion de Soin Totale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Mana": {
+  "tr": "Potion de Mana Totale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Full Rejuvenation": {
+  "tr": "Potion de Rajeunissement Totale",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Healing": {
+  "tr": "Potion de Soin",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Mana": {
+  "tr": "Potion de Mana",
+  "from": "game",
+  "kind": "item"
+ },
+ "Potion of Rejuvenation": {
+  "tr": "Potion de Rajeunissement",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of balance": {
+  "tr": "Bague d'Équilibre",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Engagement": {
+  "tr": "Anneau d'Engagement",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of magic": {
+  "tr": "Bague de Magie",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Regha": {
+  "tr": "Anneau de Regha",
+  "from": "game",
+  "kind": "item"
+ },
+ "Ring of the fox": {
+  "tr": "Bague du Renard",
+  "from": "game",
+  "kind": "composed"
+ },
+ "Ring of Truth": {
+  "tr": "Anneau de Vérité",
+  "from": "game",
+  "kind": "item"
+ },
+ "Rogue": {
+  "tr": "Rogue",
+  "from": "game",
+  "kind": "name"
+ },
+ "Royal Circlet": {
+  "tr": "Diadème Royal",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scavenger": {
+  "tr": "Charognard",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scimitar": {
+  "tr": "Cimeterre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll": {
+  "tr": "Parchemin",
+  "from": "game",
+  "kind": "name"
+ },
+ "Scroll of Fireball": {
+  "tr": "Parchemin de Boule de Feu",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Healing": {
+  "tr": "Parchemin de Soin",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Identify": {
+  "tr": "Parchemin d'Identification",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Stone Curse": {
+  "tr": "Parchemin de Malédiction de Pierre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Scroll of Town Portal": {
+  "tr": "Parchemin de Portail de Ville",
+  "from": "game",
+  "kind": "item"
+ },
+ "Skeleton": {
+  "tr": "Squelette",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton Captain": {
+  "tr": "Capitaine Squelette",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skeleton King": {
+  "tr": "Roi Squelette",
+  "from": "game",
+  "kind": "name"
+ },
+ "Skull Cap": {
+  "tr": "Cervellière",
+  "from": "game",
+  "kind": "item"
+ },
+ "Sorcerer": {
+  "tr": "Sorcier",
+  "from": "game",
+  "kind": "name"
+ },
+ "Spectral Elixir": {
+  "tr": "Élixir Spectral",
+  "from": "game",
+  "kind": "item"
+ },
+ "Splint Mail": {
+  "tr": "Brigandine",
+  "from": "game",
+  "kind": "name"
+ },
+ "Staff of Lazarus": {
+  "tr": "Bâton de Lazarus",
+  "from": "game",
+  "kind": "item"
+ },
+ "Stone Curse": {
+  "tr": "Malédiction de Pierre",
+  "from": "game",
+  "kind": "spell"
+ },
+ "Stonecleaver": {
+  "tr": "Couperet de Pierre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Succubus": {
+  "tr": "Succube",
+  "from": "game",
+  "kind": "name"
+ },
+ "Tavern Sign": {
+  "tr": "Enseigne de la Taverne",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Bleeder": {
+  "tr": "Le Saigneur",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Butcher": {
+  "tr": "Le Boucher",
+  "from": "game",
+  "kind": "name"
+ },
+ "The Butcher's Cleaver": {
+  "tr": "Le Couperet du Boucher",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Executioner's Blade": {
+  "tr": "La Lame du Bourreau",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Grandfather": {
+  "tr": "Le Grand-Père",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Needler": {
+  "tr": "L'Aiguilleteuse",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Protector": {
+  "tr": "Le Protecteur",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Rainbow Cloak": {
+  "tr": "La Cape Arc-en-ciel",
+  "from": "game",
+  "kind": "item"
+ },
+ "The Undead Crown": {
+  "tr": "La Couronne des Morts-vivants",
+  "from": "game",
+  "kind": "item"
+ },
+ "Thinking Cap": {
+  "tr": "Calot de Pensée",
+  "from": "game",
+  "kind": "item"
+ },
+ "Tower Shield": {
+  "tr": "Pavois",
+  "from": "game",
+  "kind": "item"
+ },
+ "Town Portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "the owner's decision: the name stays in English in every language, the spell, the scroll's portal and the devlog's subject alike; build the sentence so it needs no case ending (\"portál Town Portal\" where the language needs a noun to decline). The item \"Scroll of Town Portal\" keeps the game's name."
+ },
+ "Veil of Steel": {
+  "tr": "Voile d'Acier",
+  "from": "game",
+  "kind": "item"
+ },
+ "War Staff": {
+  "tr": "Bâton de Guerre",
+  "from": "game",
+  "kind": "item"
+ },
+ "Warrior": {
+  "tr": "Guerrier",
+  "from": "game",
+  "kind": "name"
+ },
+ "Windforce": {
+  "tr": "Cyclone",
+  "from": "game",
+  "kind": "item"
+ },
+ "Wizardspike": {
+  "tr": "Pointe du Sorcier",
+  "from": "game",
+  "kind": "item"
+ },
+ "Zombie": {
+  "tr": "Zombie",
+  "from": "game",
+  "kind": "name"
+ },
+ "Hellfire": {
+  "tr": "Hellfire",
+  "from": "site",
+  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
+ },
+ "town portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "in running text too: the name stays in English, written Town Portal"
+ }
+}
