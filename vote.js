@@ -15,10 +15,10 @@ window.bdT=window.bdT||function(s,v){return v?s.replace(/\{(\w+)\}/g,function(m,
 /* The Final round strip and the box's thank-you: a click on either vote link marks the visitor, who on coming back
    (or on any later page) is thanked and asked to share the vote instead. */
 (function(){
-  var KEY='bd-vote2-pressed',st,v,thank=function(){};
+  var KEY='bd-vote2-pressed',THX=3e5,st,v,thank=function(){};  /* the thank-you lasts five minutes after the click */
   function init(){st=document.getElementById('votestrip');v=document.getElementById('vote');if(st&&st.hasAttribute('data-on'))return;if(st)st.setAttribute('data-on','');
   function count(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:path,title:title,event:true})}catch(e){}}
-  function voted(){try{return +localStorage.getItem(KEY)>0}catch(e){return false}}
+  function voted(){try{var t=+localStorage.getItem(KEY);return t>0&&Date.now()-t<THX}catch(e){return false}}
   function mark(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}}
   var open=false;
   if(st){var ms=Date.parse(st.getAttribute('data-until'))-Date.now();
