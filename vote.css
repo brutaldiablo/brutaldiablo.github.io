@@ -30,4 +30,7 @@ article>.vote{margin-bottom:.4rem}
 .vote.thx{border-color:rgba(229,139,58,.7);box-shadow:0 0 0 1px rgba(229,139,58,.3),0 0 26px rgba(229,139,58,.14)}
 .vote.thx .votethx .votehead{color:var(--torch,#e58b3a)}
 @media (max-width:600px){.votestrip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.8rem;padding-top:.45rem;padding-bottom:.45rem;letter-spacing:0}.votestrip b{font-size:.72rem;letter-spacing:.08em}.votestrip .vs-vote::after,.votestrip .vs-thx::after{content:none}}
+.vote.thx .voteshare{background:transparent;color:#ffd9cf}
+.vote.thx .voteshare:hover{background:rgba(212,70,58,.18);color:#fff}
+.vote.thx .votehow{order:1}
 /* end strip */

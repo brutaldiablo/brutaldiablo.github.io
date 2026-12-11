@@ -13,29 +13,28 @@ window.bdT=window.bdT||function(s,v){return v?s.replace(/\{(\w+)\}/g,function(m,
 })();
 
 /* The Final round strip and the box's thank-you: a click on either vote link marks the visitor, who on coming back
-   (or on any later page) is thanked and asked to share the vote instead. */
+   (or on any later page) is thanked in the box and asked to share the vote. The strip and the box's vote and
+   how-to links stay, for whoever closed ModDB's page before the vote was in. */
 (function(){
   var KEY='bd-vote2-pressed',THX=3e5,st,v,thank=function(){};  /* the thank-you lasts five minutes after the click */
   function init(){st=document.getElementById('votestrip');v=document.getElementById('vote');if(st&&st.hasAttribute('data-on'))return;if(st)st.setAttribute('data-on','');
   function count(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:path,title:title,event:true})}catch(e){}}
   function voted(){try{var t=+localStorage.getItem(KEY);return t>0&&Date.now()-t<THX}catch(e){return false}}
   function mark(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}}
-  var open=false;
+  
   if(st){var ms=Date.parse(st.getAttribute('data-until'))-Date.now();
-    if(ms>0){open=true;var d=Math.floor(ms/864e5),l=st.querySelector('.vs-left');
+    if(ms>0){var d=Math.floor(ms/864e5),l=st.querySelector('.vs-left');
       l.textContent=' · '+(d<1?bdT('Last day'):bdN(d,'{n} day left','{n} days left'));st.hidden=false;
       /* one line on a phone: the days left go first if the line does not fit */
       var fit=function(){l.hidden=false;if(st.scrollWidth>st.clientWidth+1)l.hidden=true};fit();addEventListener('resize',fit);
-      st.addEventListener('click',function(){if(st.classList.contains('thx')){count('vote-strip-share '+location.pathname,'Strip share');return}mark();count('vote-strip '+location.pathname,'Strip vote')})}}
+      st.addEventListener('click',function(){mark();count('vote-strip '+location.pathname,'Strip vote')})}}
   if(v&&!v.hidden){var b=v.querySelector('.votebtn:not(.voteshare)');if(b)b.addEventListener('click',mark);
     var sh=v.querySelector('.voteshare'),tx=v.querySelector('.votesharetext');
     if(sh)sh.addEventListener('click',function(e){var url=sh.href.replace(/how-to-vote\/.*$/,'vote/');count('vote-box-share '+location.pathname,'Box share');
       if(navigator.share){e.preventDefault();navigator.share({title:document.title,text:tx?tx.textContent.trim():'',url:url}).catch(function(){})}})}
   thank=function(){if(!voted())return;
-    if(st&&open){st.classList.add('thx');st.querySelector('.vs-vote').hidden=true;st.querySelector('.vs-thx').hidden=false;
-      var lp=location.pathname.match(/^\/(cs|de|es|pl|pt-br|ru|fr|it|hu)\//);st.href=(lp?'/'+lp[1]:'')+'/how-to-vote/#share';st.removeAttribute('target')}
     if(v&&!v.hidden&&!v.classList.contains('thx')){v.classList.add('thx');
-      Array.prototype.forEach.call(v.querySelectorAll('.votetext>.votehead,.votetext>.votenote,.votebtn:not(.voteshare),.votehow'),function(e){e.hidden=true});
+      Array.prototype.forEach.call(v.querySelectorAll('.votetext>.votehead,.votetext>.votenote'),function(e){e.hidden=true});
       v.querySelector('.votethx').hidden=false;v.querySelector('.voteshare').hidden=false}}
   thank()}
   init();
