@@ -29,11 +29,11 @@ window.bdT=window.bdT||function(s,v){return v?s.replace(/\{(\w+)\}/g,function(m,
       st.addEventListener('click',function(){if(st.classList.contains('thx')){count('vote-strip-share '+location.pathname,'Strip share');return}mark();count('vote-strip '+location.pathname,'Strip vote')})}}
   if(v&&!v.hidden){var b=v.querySelector('.votebtn:not(.voteshare)');if(b)b.addEventListener('click',mark);
     var sh=v.querySelector('.voteshare'),tx=v.querySelector('.votesharetext');
-    if(sh)sh.addEventListener('click',function(e){var url=sh.href.replace(/#.*$/,'');count('vote-box-share '+location.pathname,'Box share');
+    if(sh)sh.addEventListener('click',function(e){var url=sh.href.replace(/how-to-vote\/.*$/,'vote/');count('vote-box-share '+location.pathname,'Box share');
       if(navigator.share){e.preventDefault();navigator.share({title:document.title,text:tx?tx.textContent.trim():'',url:url}).catch(function(){})}})}
   thank=function(){if(!voted())return;
     if(st&&open){st.classList.add('thx');st.querySelector('.vs-vote').hidden=true;st.querySelector('.vs-thx').hidden=false;
-      var lp=location.pathname.match(/^\/(cs|de|es|pl|pt-br|ru|fr|it|hu)\//);st.href=(lp?'/'+lp[1]:'')+'/vote/#share';st.removeAttribute('target')}
+      var lp=location.pathname.match(/^\/(cs|de|es|pl|pt-br|ru|fr|it|hu)\//);st.href=(lp?'/'+lp[1]:'')+'/how-to-vote/#share';st.removeAttribute('target')}
     if(v&&!v.hidden&&!v.classList.contains('thx')){v.classList.add('thx');
       Array.prototype.forEach.call(v.querySelectorAll('.votetext>.votehead,.votetext>.votenote,.votebtn:not(.voteshare),.votehow'),function(e){e.hidden=true});
       v.querySelector('.votethx').hidden=false;v.querySelector('.voteshare').hidden=false}}
