@@ -180,7 +180,7 @@ window.bdT=window.bdT||function(s,v){return v?s.replace(/\{(\w+)\}/g,function(m,
     l.hidden=false}
   function count(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:path,title:title,event:true})}catch(e){}}
   var KEY='bd-vote2-pressed',box=document.getElementById('share');
-  function pressedRecently(){try{var t=+localStorage.getItem(KEY);return t>0&&Date.now()-t<30*864e5}catch(e){return false}}
+  function pressedRecently(){try{var t=+localStorage.getItem(KEY);return t>0&&Date.now()-t<3e5}catch(e){return false}}
   function thank(scroll){if(!pressedRecently())return;document.getElementById('thx').hidden=false;box.classList.add('voted');if(scroll)box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})}
   Array.prototype.forEach.call(document.querySelectorAll('#gobtn,[data-vote]'),function(el){el.addEventListener('click',function(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}count('vote-click '+location.pathname,'Vote now')})});
   thank(false);
