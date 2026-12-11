@@ -4,14 +4,30 @@
 .vote .votebadge{width:62px;height:70px;max-width:none}
 .vote .votetext{display:grid;gap:.15rem}
 .vote .votekick{font-family:var(--ui,system-ui,sans-serif);font-weight:600;font-size:.74rem;line-height:1.4;letter-spacing:.2em;text-transform:uppercase;color:#f0776a}
-.vote .votehead{font-family:var(--display,Georgia,serif);font-weight:700;font-size:1.35rem;line-height:1.2;color:var(--bone,#e8dcc4)}
+.vote .votehead{text-wrap:balance;font-family:var(--display,Georgia,serif);font-weight:700;font-size:1.35rem;line-height:1.2;color:var(--bone,#e8dcc4)}
 .vote .votenote{font-size:.95rem;line-height:1.45;color:var(--ash,#a3957f)}
 .vote .voteact{display:grid;gap:.45rem;justify-items:center}
 .vote .voteleft{font-family:var(--ui,system-ui,sans-serif);font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bone,#e8dcc4);white-space:nowrap;display:flex;align-items:baseline;gap:.4em}
 .vote .voteleft b{font-family:var(--display,Georgia,serif);font-size:2rem;line-height:1;letter-spacing:0;color:#fff6ea}
 .vote .votebtn{display:inline-flex;align-items:center;font-family:var(--ui,system-ui,sans-serif);font-weight:600;font-size:.95rem;letter-spacing:.02em;text-decoration:none;padding:.7em 1.1em;border:1px solid #d4463a;background:var(--ember,#b4281d);color:#fff6ea;white-space:nowrap}
+.vote .votehow{font-family:var(--ui,system-ui,sans-serif);font-size:.82rem;color:var(--ash,#a3957f);text-decoration:underline;text-decoration-color:rgba(212,70,58,.6);text-underline-offset:.15em;white-space:nowrap}
+.vote .votehow:hover{color:var(--bone,#e8dcc4)}
 .vote .votebtn:hover{background:#c9311f;color:#fff}
 .hero .vote{width:100%;max-width:40rem}
 article>.vote{margin-bottom:.4rem}
 .votewrap{max-width:46rem;margin:1.6rem auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-@media (max-width:560px){.vote{grid-template-columns:auto minmax(0,1fr)}.vote .voteact{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem}}
+@media (max-width:560px){.vote{grid-template-columns:auto minmax(0,1fr)}.vote .voteact{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem}.vote .votehow{flex-basis:100%;text-align:right}}
+
+/* The Final round strip */
+.votestrip{display:block;text-align:center;padding:.5rem max(16px,env(safe-area-inset-right,0px)) .5rem max(16px,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#5a120c,#8e1d14 50%,#5a120c);color:#fff1e2;font-family:var(--ui,system-ui,sans-serif);font-size:.86rem;line-height:1.35;letter-spacing:.02em;text-decoration:none;border-bottom:1px solid rgba(240,119,106,.45)}
+.votestrip[hidden],.votestrip [hidden]{display:none}
+.votestrip b{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:#ffb3a6}
+.votestrip:hover{background:linear-gradient(90deg,#6a160e,#a52418 50%,#6a160e);color:#fff}
+.votestrip .vs-vote::after,.votestrip .vs-thx::after{content:" →";color:#ffb3a6}
+.vote .votehead em{font-style:normal;color:#f0776a}
+.vote .votethx{display:grid;gap:.15rem}
+.vote .votethx[hidden],.vote [hidden]{display:none}
+.vote.thx{border-color:rgba(229,139,58,.7);box-shadow:0 0 0 1px rgba(229,139,58,.3),0 0 26px rgba(229,139,58,.14)}
+.vote.thx .votethx .votehead{color:var(--torch,#e58b3a)}
+@media (max-width:600px){.votestrip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.8rem;padding-top:.45rem;padding-bottom:.45rem;letter-spacing:0}.votestrip b{font-size:.72rem;letter-spacing:.08em}.votestrip .vs-vote::after,.votestrip .vs-thx::after{content:none}}
+/* end strip */
