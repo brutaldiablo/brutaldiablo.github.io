@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/de/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Wie die großen Brocken von Brutal Diablo entstanden sind: die Technik, die Sackgassen und was wir dabei gelernt haben.</description>
   <language>de</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog von Brutal Diablo</title><link>https://brutaldiablo.com/de/devlog/</link></image>
+  <item>
+    <title>Vier Tore des Bösen</title>
+    <link>https://brutaldiablo.com/de/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/de/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Wenn über Tristram die Sonne untergeht, fangen seine vier Wege in die Dunkelheit an zu glühen. Da unten ist etwas wach, und es hätte liebend gern Gesellschaft.</p>]]></description>
+  </item>
   <item>
     <title>Das Rätsel um den hüpfenden B00b</title>
     <link>https://brutaldiablo.com/de/devlog/succubus-3d/</link>

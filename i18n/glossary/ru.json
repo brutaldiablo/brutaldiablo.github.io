@@ -342,11 +342,6 @@
   "from": "game",
   "kind": "item"
  },
- "Pause": {
-  "tr": "Пауза",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Пепин",
   "from": "game",
@@ -416,11 +411,6 @@
   "tr": "Кольцо Истины",
   "from": "game",
   "kind": "item"
- },
- "Rising Sun": {
-  "tr": "таверну \"Восход\"",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Разбойница",
@@ -496,16 +486,6 @@
   "tr": "Маг",
   "from": "game",
   "kind": "name"
- },
- "Sound off": {
-  "tr": "Звук ВЫКЛ",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "Звук ВКЛ",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Призрачный Эликсир",

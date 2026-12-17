@@ -343,11 +343,6 @@
   "from": "game",
   "kind": "item"
  },
- "Pause": {
-  "tr": "Pause",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Pepin",
   "from": "game",
@@ -417,11 +412,6 @@
   "tr": "Ring der Wahrheit",
   "from": "game",
   "kind": "item"
- },
- "Rising Sun": {
-  "tr": "Aufgehende Sonne",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Jägerin",
@@ -497,16 +487,6 @@
   "tr": "Magier",
   "from": "game",
   "kind": "name"
- },
- "Sound off": {
-  "tr": "TonAus",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "TonAn",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Spektralelixier",

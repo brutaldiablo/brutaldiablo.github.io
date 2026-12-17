@@ -275,6 +275,11 @@
   "from": "game",
   "kind": "item"
  },
+ "Hellfire": {
+  "tr": "Hellfire",
+  "from": "site",
+  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
+ },
  "Horned Demon": {
   "tr": "Démon Cornu",
   "from": "game",
@@ -586,6 +591,11 @@
   "from": "site",
   "note": "the owner's decision: the name stays in English in every language, the spell, the scroll's portal and the devlog's subject alike; build the sentence so it needs no case ending (\"portál Town Portal\" where the language needs a noun to decline). The item \"Scroll of Town Portal\" keeps the game's name."
  },
+ "town portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "in running text too: the name stays in English, written Town Portal"
+ },
  "Veil of Steel": {
   "tr": "Voile d'Acier",
   "from": "game",
@@ -615,15 +625,5 @@
   "tr": "Zombie",
   "from": "game",
   "kind": "name"
- },
- "Hellfire": {
-  "tr": "Hellfire",
-  "from": "site",
-  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
- },
- "town portal": {
-  "tr": "Town Portal",
-  "from": "site",
-  "note": "in running text too: the name stays in English, written Town Portal"
  }
 }

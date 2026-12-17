@@ -339,11 +339,6 @@
   "from": "game",
   "kind": "item"
  },
- "Pause": {
-  "tr": "Pausa",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Pepin",
   "from": "game",
@@ -413,11 +408,6 @@
   "tr": "Anillo de la verdad",
   "from": "game",
   "kind": "item"
- },
- "Rising Sun": {
-  "tr": "taberna del Sol Naciente",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Arpía",
@@ -493,16 +483,6 @@
   "tr": "Hechicero",
   "from": "game",
   "kind": "name"
- },
- "Sound off": {
-  "tr": "APAGADO Sonido",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "ENCENDIDO Sonido",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Elixir espectral",

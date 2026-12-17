@@ -1,0 +1,46 @@
+/* Four gates of evil: the night bar, quotations, the overview's labels, the YouTube Short, the reel */
+/* the night bar: the night's own colours, a moon carrying the hour */
+  .night{display:grid;grid-template-columns:2.4rem 1fr;column-gap:.9rem;align-items:center;margin-top:.7rem;font-family:var(--ui)}
+  .night .pp{grid-row:1;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--stone-2);background:var(--ink);color:var(--bone);cursor:pointer;display:grid;place-items:center;padding:0}
+  .night .pp:hover{border-color:var(--torch)}
+  .night .pp svg{width:.9rem;height:.9rem;fill:currentColor}
+  .night .bar{grid-row:1;position:relative;height:2.4rem;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+  .night .track{position:absolute;left:0;right:0;top:50%;height:8px;margin-top:-4px;border-radius:4px;border:1px solid var(--stone-2);
+    background:linear-gradient(90deg,#6a4a3c 0%,#2a2030 4%,#15161f 8%,#15161f 70%,#2a2836 76%,#45434f 88%,#4e4c5a 100%)}
+  .night .moon{position:absolute;top:50%;left:40%;width:1.1rem;height:1.1rem;margin:-.55rem 0 0 -.55rem;border-radius:50%;background:#efe6d2;
+    box-shadow:0 0 10px 3px rgba(239,230,210,.35);pointer-events:none}
+  .night .clock{position:absolute;bottom:1.45rem;left:50%;transform:translateX(-50%);font-size:.8rem;font-weight:700;color:var(--bone);
+    font-variant-numeric:tabular-nums;background:rgba(12,9,8,.85);padding:.1em .45em;border-radius:2px;white-space:nowrap}
+  .night input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+  .night .bar:focus-within .moon{box-shadow:0 0 0 2px var(--torch),0 0 10px 3px rgba(239,230,210,.35)}
+  .night .ticks{grid-column:2;position:relative;height:1.3rem}
+  .night .ticks button{position:absolute;top:0;transform:translateX(-50%);font:inherit;font-size:.74rem;color:var(--ash);background:none;border:0;padding:.1em .3em;cursor:pointer}
+  .night .ticks button:hover{color:var(--bone)}
+  .night .ticks button.on{color:var(--torch)}
+  /* a quotation inside a paragraph, marked so it reads as the source's own words */
+  .say{font-family:var(--display);font-style:italic;font-size:1.06em;color:#f6ead2;background:rgba(180,40,29,.24);padding:.04em .28em;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .pair figcaption,.pair .night{max-width:none}
+  /* the slider's knob, larger, and lit while you hold it */
+  .cmp .handle::after{width:2.6rem;height:2.6rem;margin:-1.3rem 0 0 -1.3rem}
+  .cmp .handle::before{font-size:1.15rem}
+  .cmp:hover .handle::after,.cmp:active .handle::after{border-color:var(--torch)}
+  /* the overview: Tristram from above, the four named on it; opens at full size */
+  .ov{display:block;position:relative}
+  .ov .lbl{position:absolute;transform:translate(-50%,-100%);font-family:var(--display);font-size:clamp(.72rem,1.6vw,1rem);color:#f6ead2;
+    letter-spacing:.04em;white-space:nowrap;text-shadow:0 0 6px #000,0 0 3px #000,0 1px 2px #000;pointer-events:none}
+  .ov .lbl::after{content:"";display:block;width:1px;height:clamp(10px,2.4vw,22px);margin:.2em auto 0;background:rgba(246,234,210,.7)}
+  /* a YouTube Short: its poster stands upright, the player replaces it on a click */
+  .yt.short{max-width:340px;margin:1.6rem auto}
+  .yt .ytplay img{width:100%;height:auto;display:block}
+  .yt .ytplay{position:relative;display:block;background:#000}
+  .yt .ytplay:hover img{filter:brightness(1.12)}
+  .yt .play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px/16px;background:#f00;box-shadow:0 4px 18px rgba(0,0,0,.5);transition:transform .15s}
+  .yt .play::after{content:"";position:absolute;left:27px;top:14px;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
+  .yt .ytplay:hover .play{transform:scale(1.07)}
+  .yt.short iframe,.yt.short video{display:block;width:100%;height:auto;aspect-ratio:9/16;border:0;background:#000}
+  .yt figcaption{text-align:center;margin-top:.5rem}
+  .frame .again{position:absolute;right:.6rem;bottom:.6rem;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--stone-2);background:rgba(10,8,8,.72);color:var(--bone);cursor:pointer;display:grid;place-items:center;padding:0}
+  .frame .again:hover,.frame .again:focus-visible{border-color:var(--torch)}
+  .frame .again svg{width:1.15rem;height:1.15rem;fill:currentColor}
+  .reel{max-width:360px;margin:1.6rem auto}
+  .reel video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid var(--stone-2)}

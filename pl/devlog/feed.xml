@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/pl/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Jak powstawały większe elementy Brutal Diablo: technikalia, ślepe uliczki i to, czego się nauczyliśmy.</description>
   <language>pl</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog Brutal Diablo</title><link>https://brutaldiablo.com/pl/devlog/</link></image>
+  <item>
+    <title>Cztery bramy zła</title>
+    <link>https://brutaldiablo.com/pl/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/pl/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Kiedy nad Tristram zachodzi słońce, cztery drogi w ciemność zaczynają się żarzyć. Coś tam na dole nie śpi i chętnie przyjmie towarzystwo.</p>]]></description>
+  </item>
   <item>
     <title>Zagadka podskakującego b00ba</title>
     <link>https://brutaldiablo.com/pl/devlog/succubus-3d/</link>

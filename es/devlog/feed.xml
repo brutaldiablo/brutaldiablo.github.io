@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/es/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Cómo hicimos las partes más grandes de Brutal Diablo: la técnica, los callejones sin salida y lo que aprendimos.</description>
   <language>es</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog de Brutal Diablo</title><link>https://brutaldiablo.com/es/devlog/</link></image>
+  <item>
+    <title>Cuatro puertas del mal</title>
+    <link>https://brutaldiablo.com/es/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/es/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Cuando el sol se pone sobre Tristram, sus cuatro caminos hacia la oscuridad empiezan a brillar. Algo ahí abajo está despierto, y le encantaría tener compañía.</p>]]></description>
+  </item>
   <item>
     <title>El misterio del pech0 saltarín</title>
     <link>https://brutaldiablo.com/es/devlog/succubus-3d/</link>

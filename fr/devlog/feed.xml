@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/fr/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Comment les gros morceaux de Brutal Diablo ont été faits : la technique, les impasses et ce qu'on a appris.</description>
   <language>fr</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog de Brutal Diablo</title><link>https://brutaldiablo.com/fr/devlog/</link></image>
+  <item>
+    <title>Les quatre portes du mal</title>
+    <link>https://brutaldiablo.com/fr/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/fr/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Quand le soleil se couche sur Tristram, ses quatre chemins vers les ténèbres se mettent à luire. Quelque chose est réveillé là-dessous, et un peu de compagnie lui ferait très plaisir.</p>]]></description>
+  </item>
   <item>
     <title>Le mystère du l0l0 qui rebondit</title>
     <link>https://brutaldiablo.com/fr/devlog/succubus-3d/</link>

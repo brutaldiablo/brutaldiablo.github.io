@@ -312,6 +312,11 @@
   "note": "the owner's decision (2026-12-07, decisions page): English, as Hungarian fans and the press write it; Hungarian suffixes attach to it (a Butchert, Lazarusnak)",
   "kind": "item"
  },
+ "Hellfire": {
+  "tr": "Hellfire",
+  "from": "site",
+  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
+ },
  "Horned Demon": {
   "tr": "Bika Démon",
   "from": "game",
@@ -658,6 +663,11 @@
   "from": "site",
   "note": "the owner's decision: the name stays in English in every language, the spell, the scroll's portal and the devlog's subject alike; build the sentence so it needs no case ending (\"portál Town Portal\" where the language needs a noun to decline). The item \"Scroll of Town Portal\" keeps the game's name."
  },
+ "town portal": {
+  "tr": "Town Portal",
+  "from": "site",
+  "note": "in running text too: the name stays in English, written Town Portal"
+ },
  "Veil of Steel": {
   "tr": "Veil of Steel",
   "from": "site",
@@ -691,15 +701,5 @@
   "tr": "Zombi",
   "from": "game",
   "kind": "name"
- },
- "Hellfire": {
-  "tr": "Hellfire",
-  "from": "site",
-  "note": "the owner's decision: stays in English, as the expansion's name and as the name of a look on the items devlog"
- },
- "town portal": {
-  "tr": "Town Portal",
-  "from": "site",
-  "note": "in running text too: the name stays in English, written Town Portal"
  }
 }

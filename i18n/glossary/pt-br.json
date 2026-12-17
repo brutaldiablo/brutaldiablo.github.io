@@ -341,11 +341,6 @@
   "from": "game",
   "kind": "item"
  },
- "Pause": {
-  "tr": "Pausa",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Pepin",
   "from": "game",
@@ -415,11 +410,6 @@
   "tr": "Anel da verdade",
   "from": "game",
   "kind": "item"
- },
- "Rising Sun": {
-  "tr": "Sol Nascente",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Renegada",
@@ -497,16 +487,6 @@
   "from": "site",
   "kind": "name",
   "note": "the owner's decision (diablo#1041): Blizzard's pt-BR class names for Diablo (1996) itself (Guerreiros, Renegados e Magos), as in D2R and Diablo IV"
- },
- "Sound off": {
-  "tr": "Som INATIVO",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "Som ATIVO",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Elixir espectral",

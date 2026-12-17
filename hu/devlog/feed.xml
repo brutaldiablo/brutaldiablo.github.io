@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/hu/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Így készültek a Brutal Diablo nagyobb darabjai: a technika, a zsákutcák, és amit megtanultunk.</description>
   <language>hu</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Brutal Diablo devlog</title><link>https://brutaldiablo.com/hu/devlog/</link></image>
+  <item>
+    <title>A gonosz négy kapuja</title>
+    <link>https://brutaldiablo.com/hu/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/hu/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Amikor Tristram fölött lemegy a nap, izzani kezd a sötétségbe vezető négy útja. Odalent valami ébren van, és nagyon örülne egy kis társaságnak.</p>]]></description>
+  </item>
   <item>
     <title>A pattogó cick0 rejtélye</title>
     <link>https://brutaldiablo.com/hu/devlog/succubus-3d/</link>

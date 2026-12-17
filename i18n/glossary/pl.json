@@ -344,11 +344,6 @@
   "from": "game",
   "kind": "item"
  },
- "Pause": {
-  "tr": "Pauza",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Pepin",
   "from": "game",
@@ -418,11 +413,6 @@
   "tr": "Pierścień Prawdy",
   "from": "game",
   "kind": "item"
- },
- "Rising Sun": {
-  "tr": "Wschodzące Słońce",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Łotrzyca",
@@ -498,16 +488,6 @@
   "tr": "Czarodziej",
   "from": "game",
   "kind": "name"
- },
- "Sound off": {
-  "tr": "Dźwięk NIE",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "Dźwięk TAK",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Widmowy Eliksir",

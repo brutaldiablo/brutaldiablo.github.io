@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/cs/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Jak vznikaly větší části Brutal Diablo: technologie, slepé uličky a co jsme se naučili.</description>
   <language>cs</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Devlog Brutal Diablo</title><link>https://brutaldiablo.com/cs/devlog/</link></image>
+  <item>
+    <title>Čtyři brány zla</title>
+    <link>https://brutaldiablo.com/cs/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/cs/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img alt="" height="630" src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" width="1200"/></p><p>Když nad Tristramem zapadne slunce, jeho čtyři cesty do tmy se rozzáří. Něco tam dole je vzhůru a moc rádo by společnost.</p>]]></description>
+  </item>
   <item>
     <title>Záhada poskakující k0zy</title>
     <link>https://brutaldiablo.com/cs/devlog/succubus-3d/</link>

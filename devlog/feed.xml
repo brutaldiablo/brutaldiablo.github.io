@@ -6,8 +6,15 @@
   <atom:link href="https://brutaldiablo.com/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How the bigger pieces of Brutal Diablo were made: the tech, the dead ends and what we learned.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://brutaldiablo.com/img/mark_180.png</url><title>Brutal Diablo devlog</title><link>https://brutaldiablo.com/devlog/</link></image>
+  <item>
+    <title>Four gates of evil</title>
+    <link>https://brutaldiablo.com/devlog/four-gates/</link>
+    <guid isPermaLink="true">https://brutaldiablo.com/devlog/four-gates/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <description><![CDATA[<p><img src="https://brutaldiablo.com/img/devlog/four-gates/og.jpg" alt="" width="1200" height="630"></p><p>When the sun goes down over Tristram, its four paths into the darkness start to glow. Something down there is awake, and it would love some company.</p>]]></description>
+  </item>
   <item>
     <title>The mystery of the bouncing b00b</title>
     <link>https://brutaldiablo.com/devlog/succubus-3d/</link>

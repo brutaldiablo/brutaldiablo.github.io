@@ -360,11 +360,6 @@
   "kind": "item",
   "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
  },
- "Pause": {
-  "tr": "Pauza",
-  "from": "game",
-  "kind": "name"
- },
  "Pepin": {
   "tr": "Pepin",
   "from": "game",
@@ -437,11 +432,6 @@
   "from": "site",
   "kind": "item",
   "note": "the owner's decision (diablo#1041): Czech fans write uniques in English, so the game's Czech name takes the English one in brackets; in a post, the first mention only"
- },
- "Rising Sun": {
-  "tr": "Vycházející Slunce",
-  "from": "game",
-  "kind": "name"
  },
  "Rogue": {
   "tr": "Zlodějka",
@@ -519,16 +509,6 @@
   "tr": "Čaroděj",
   "from": "game",
   "kind": "name"
- },
- "Sound off": {
-  "tr": "Zvuky VYP",
-  "from": "game",
-  "kind": "composed"
- },
- "Sound on": {
-  "tr": "Zvuky ZAP",
-  "from": "game",
-  "kind": "composed"
  },
  "Spectral Elixir": {
   "tr": "Spektrální Elixír",
